@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6008935591930237326
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6829107127937724556}
+  - component: {fileID: 6809168364098602156}
+  m_Layer: 0
+  m_Name: M2_FlowerAnatomy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6829107127937724556
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6008935591930237326}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6809168364098602156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6008935591930237326}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3518ef84687f4f141bcd86a053d4a52e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M2_FlowerAnatomyModule
+  steps:
+  - title: "\xC7i\xE7e\u011Fin K\u0131s\u0131mlar\u0131 (Genel ve Katmanl\u0131 Yap\u0131)"
+    description: "\xC7i\xE7ek; \xE7i\xE7ek sap\u0131, \xE7anak yaprak, ta\xE7 yaprak, erkek organ ve di\u015Fi organdan olu\u015Fan \xFCreme yap\u0131s\u0131d\u0131r. Zaman \xE7ubu\u011Funu kayd\u0131rarak katmanlar\u0131 ay\u0131r\u0131n!"
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Ta\xE7 Yaprak, \xC7anak Yaprak ve \xC7i\xE7ek Sap\u0131"
+    description: "Ye\u015Fil \xE7anak yapraklar tomurcu\u011Fu korur ve fotosentez yapar; renkli ta\xE7 yapraklar ise ar\u0131 ve kelebekleri \xE7i\xE7e\u011Fe \xE7eker."
+    timelineStart: 0.33
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Erkek Organ: Ba\u015F\xE7\u0131k ve Sap\xE7\u0131k"
+    description: "Sap\xE7\u0131k ba\u015F\xE7\u0131\u011F\u0131 ta\u015F\u0131r; ba\u015F\xE7\u0131kta ise erkek \xFCreme h\xFCcrelerini bar\u0131nd\u0131ran alt\u0131n sar\u0131s\u0131 polenler (\xE7i\xE7ek tozlar\u0131) \xFCretilir."
+    timelineStart: 0.66
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Di\u015Fi Organ: Tepesi, Borusu ve Yumurtal\u0131k"
+    description: "Yap\u0131\u015Fkan di\u015Ficik tepesi poleni tutar, di\u015Ficik borusu yumurtal\u0131\u011Fa iletir. Yumurtal\u0131k i\xE7indeki tohum taslaklar\u0131nda yumurta h\xFCcresi bulunur."
+    timelineStart: 1
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 16
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.8
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}

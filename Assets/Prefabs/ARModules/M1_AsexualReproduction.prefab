@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3790048509064446831
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1115000098598466592}
+  - component: {fileID: 5962534716106936056}
+  m_Layer: 0
+  m_Name: M1_AsexualReproduction
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1115000098598466592
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790048509064446831}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5962534716106936056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790048509064446831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e70043dea62b9d4d96e0227a0ac72e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M1_AsexualReproductionModule
+  steps:
+  - title: "1. Vejetatif \xDCreme: \xC7ilek ve G\xFCl (G\xF6rsel 3.1.1)"
+    description: "Bitkilerin k\xF6k, g\xF6vde veya yapra\u011F\u0131ndan yeni bitkilerin olu\u015Fmas\u0131d\u0131r. \xC7ilek, g\xFCl, kavak, s\xF6\u011F\xFCt ve patates bitkilerinde g\xF6r\xFCl\xFCr."
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "2. B\xF6l\xFCnme ile \xDCreme: Amip ve \xD6glena (G\xF6rsel 3.1.2)"
+    description: "Tek h\xFCcreli bir canl\u0131 b\xF6l\xFCnerek birbiriyle ayn\u0131 kal\u0131tsal yap\u0131da iki yeni canl\u0131 olu\u015Fturur. Amip, \xF6glena, bakteri ve paramesyumda g\xF6r\xFCl\xFCr."
+    timelineStart: 0.25
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "3. Tomurcuklanma ile \xDCreme: Maya ve Hidra (G\xF6rsel 3.1.3)"
+    description: "Ana canl\u0131n\u0131n v\xFCcudunda olu\u015Fan tomurcuk \u015Feklindeki \xE7\u0131k\u0131nt\u0131n\u0131n geli\u015Ferek yeni birey olu\u015Fturmas\u0131d\u0131r. Bira mayas\u0131 ve hidrada g\xF6r\xFCl\xFCr."
+    timelineStart: 0.5
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "4. Rejenerasyon ile \xDCreme: Planarya ve Denizy\u0131ld\u0131z\u0131"
+    description: "Kopan par\xE7alar\u0131n kendilerini tamamlayarak yeni canl\u0131lar olu\u015Fturmas\u0131d\u0131r. Planarya veya denizy\u0131ld\u0131z\u0131na dokunarak b\xF6l\xFCnmeyi ba\u015Flat\u0131n!"
+    timelineStart: 0.75
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 20
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.75
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}

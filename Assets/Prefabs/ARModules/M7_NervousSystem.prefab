@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3515701690060263592
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 442568953128695740}
+  - component: {fileID: 6175151390673423478}
+  m_Layer: 0
+  m_Name: M7_NervousSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &442568953128695740
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3515701690060263592}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6175151390673423478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3515701690060263592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e90d9291407ac840b87cefe24ccef25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M7_NervousSystemModule
+  steps:
+  - title: "Merkez\xEE Sinir Sistemi"
+    description: "Beyin, Beyincik, Omurilik So\u011Fan\u0131 ve Omurilikten olu\u015Fur. G\xF6revlerini g\xF6rmek i\xE7in 3D beyin b\xF6lgelerine dokunun!"
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Sinir H\xFCcresi (N\xF6ron)"
+    description: "Duyu organlar\u0131ndan gelen uyar\u0131lar dendritlerden al\u0131n\u0131r, h\xFCcre g\xF6vdesinden ge\xE7erek miyelinli akson boyunca elektrik impulsu olarak iletilir."
+    timelineStart: 0.25
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Diz Kapa\u011F\u0131 Refleksi"
+    description: "Refleks \xE7ekicine veya dize dokunun! Uyar\u0131 duyu n\xF6ronuyla Omurili\u011Fe gider, beyne u\u011Framadan motor n\xF6ronla bacak kas\u0131na ani tepki verir."
+    timelineStart: 0.5
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Merkez\xEE ve \xC7evresel A\u011F"
+    description: "Merkez\xEE sinir sistemi (I-IV) y\xF6netim merkezidir; \xC7evresel sinir sistemi (V-VI) t\xFCm v\xFCcuda da\u011F\u0131lan sinir a\u011F\u0131yla ileti\u015Fimi sa\u011Flar."
+    timelineStart: 0.75
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 18
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.75
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}

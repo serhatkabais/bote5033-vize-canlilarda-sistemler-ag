@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &573202002833376581
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7499665900311999314}
+  - component: {fileID: 7351398718146940039}
+  m_Layer: 0
+  m_Name: M8_EndocrineSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7499665900311999314
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 573202002833376581}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7351398718146940039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 573202002833376581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c52a74f48953d32448c27be5a1563f97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M8_EndocrineSystemModule
+  steps:
+  - title: "\u0130\xE7 Salg\u0131 Bezleri Haritas\u0131 (Etkinlik \u0130stasyonu-21)"
+    description: "\u0130\xE7 salg\u0131 bezlerinin \xFCretti\u011Fi 'hormon' ad\u0131 verilen salg\u0131lar kan yoluyla ta\u015F\u0131n\u0131r. 1'den 5'e kadar numaraland\u0131r\u0131lm\u0131\u015F bezlere dokunarak g\xF6revlerini inceleyin!"
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Hipofiz (B\xFCy\xFCme Hormonu) ve Tiroit Bezi (Tiroksin)"
+    description: "Hipofiz bezi b\xFCy\xFCmeyi d\xFCzenler ve sinir sistemi ile i\xE7 salg\u0131 bezleri aras\u0131ndaki uyumu sa\u011Flar. Tiroit bezi ise tiroksin hormonuyla kimyasal olaylar\u0131 d\xFCzenler."
+    timelineStart: 0.25
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Korku ve Heyecan An\u0131: B\xF6brek \xDCst\xFC Bezi (Adrenalin)"
+    description: "Korku, \xF6fke, co\u015Fku ve stres an\u0131nda B\xF6brek \xDCst\xFC Bezi 'Adrenalin' salg\u0131lar; kalp at\u0131\u015F\u0131, solunum ve kan dola\u015F\u0131m\u0131 h\u0131zlan\u0131r. Dokunarak uyaran verin!"
+    timelineStart: 0.5
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Kan \u015Eekeri Dengesi: Pankreas (\u0130ns\xFClin ve Glukagon)"
+    description: "Pankreas kan \u015Fekerini dengeler: \u0130ns\xFClin kandaki \u015Fekeri azalt\u0131r, Glukagon ise kandaki \u015Fekeri art\u0131r\u0131r. Pankreasa dokunarak mod de\u011Fi\u015Ftirin!"
+    timelineStart: 0.75
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 22
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.75
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}

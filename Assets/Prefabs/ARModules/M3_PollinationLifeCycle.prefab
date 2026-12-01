@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &414090429299028390
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 661142546305955209}
+  - component: {fileID: 7394203085803973939}
+  m_Layer: 0
+  m_Name: M3_PollinationLifeCycle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &661142546305955209
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 414090429299028390}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7394203085803973939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 414090429299028390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a15df576ad78a3f468843ac6453f4e1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M3_PollinationLifeCycleModule
+  steps:
+  - title: "Tozla\u015Fma: Ar\u0131n\u0131n Polen Ta\u015F\u0131mas\u0131"
+    description: "Erkek organ\u0131n ba\u015F\xE7\u0131\u011F\u0131ndaki polenlerin su, r\xFCzg\xE2r veya ar\u0131 gibi hayvanlarla di\u015Fi organ\u0131n tepesine ta\u015F\u0131nmas\u0131na tozla\u015Fma denir. Ar\u0131ya dokunun!"
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Polen T\xFCp\xFC ve D\xF6llenme (Kesit)"
+    description: "Di\u015Ficik tepesine ula\u015Fan polen, di\u015Ficik borusundan yumurtal\u0131\u011Fa do\u011Fru polen t\xFCp\xFC olu\u015Fturur. Sperm ve yumurta birle\u015Ferek zigotu olu\u015Fturur."
+    timelineStart: 0.25
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Tohum ve Meyve Olu\u015Fumu"
+    description: "D\xF6llenmeden sonra zigot geli\u015Ferek embriyoyu, tohum tasla\u011F\u0131 tohumu (\xE7ekirde\u011Fi), yumurtal\u0131k ise geli\u015Ferek sulu elma meyvesini olu\u015Fturur."
+    timelineStart: 0.5
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Elma Bitkisinin Ya\u015Fam D\xF6ng\xFCs\xFC"
+    description: "Tohumun \xE7imlenmesiyle gen\xE7 bitki (fide) ve yeti\u015Fkin elma a\u011Fac\u0131 olu\u015Fur; \xE7i\xE7ek a\xE7ma, tozla\u015Fma, d\xF6llenme ve meyve ile d\xF6ng\xFC tamamlan\u0131r."
+    timelineStart: 0.75
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 20
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.75
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2340560313673547064
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3643304841605025080}
+  - component: {fileID: 3921563741131018297}
+  m_Layer: 0
+  m_Name: M6_HumanReproduction
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3643304841605025080
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2340560313673547064}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3921563741131018297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2340560313673547064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db2e59be7c5fd10498833606af3d4adc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M6_HumanReproductionModule
+  steps:
+  - title: "Erkek \xDCreme Yap\u0131 ve Organlar\u0131 (G\xF6rsel 3.1.22)"
+    description: "Testis (sperm \xFCretir), Sperm Kanal\u0131 (spermi ta\u015F\u0131r), Salg\u0131 Bezleri (hareketi kolayla\u015Ft\u0131ran s\u0131v\u0131 \xFCretir) ve Penisten olu\u015Fur. Organlara dokunun!"
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Di\u015Fi \xDCreme Yap\u0131 ve Organlar\u0131 (G\xF6rsel 3.1.23)"
+    description: "Yumurtal\u0131k (yumurta \xFCretir), Yumurta Kanal\u0131 (d\xF6llenmenin ger\xE7ekle\u015Fti\u011Fi yer), D\xF6l Yata\u011F\u0131 (bebe\u011Fin geli\u015Fti\u011Fi yer) ve Vajinadan olu\u015Fur."
+    timelineStart: 0.25
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "E\u015Fey H\xFCcreleri ve D\xF6llenme (G\xF6rsel 3.1.21)"
+    description: "B\xFCy\xFCk ve hareketsiz Yumurta h\xFCcresi ile k\xFC\xE7\xFCk, kam\xE7\u0131l\u0131 ve hareketli Sperm h\xFCcresinin \xE7ekirdeklerinin birle\u015Fmesine d\xF6llenme denir."
+    timelineStart: 0.5
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "Zigottan Bebe\u011Fe Geli\u015Fim D\xF6ng\xFCs\xFC (S. 105)"
+    description: "D\xF6llenmi\u015F yumurtaya Zigot denir. Zigot b\xF6l\xFCn\xFCp geli\u015Ferek Embriyoyu, 2. aydan sonra Fet\xFCs\xFC ve yakla\u015F\u0131k 40 hafta sonunda Bebe\u011Fi olu\u015Fturur."
+    timelineStart: 0.75
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 20
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.75
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}

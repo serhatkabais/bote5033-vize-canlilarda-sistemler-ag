@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3026258010827284459
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 828225729860439616}
+  - component: {fileID: 1507414259331139897}
+  m_Layer: 0
+  m_Name: M4_SeedGermination
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &828225729860439616
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3026258010827284459}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1507414259331139897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3026258010827284459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b334a93c6962c74ea3c2116fe39225b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuzafferHoca.AR.M4_SeedGerminationModule
+  steps:
+  - title: "Tohumun Yap\u0131s\u0131: Kabuk, \xC7enek ve Embriyo"
+    description: "Tohum; d\u0131\u015Fta koruyucu tohum kabu\u011Fu, ortada embriyo (gen\xE7 bitki tasla\u011F\u0131) ve embriyoyu \xE7imlenme s\u0131ras\u0131nda besleyen \xE7enekten (besin dokusu) olu\u015Fur."
+    timelineStart: 0
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "G\xF6rsel 3.1.8: Bir Tohumun \xC7imlenme S\xFCreci"
+    description: "Su alan tohum \u015Fi\u015Fer ve kabu\u011Fu \xE7atlar. \xD6nce embriyonik k\xF6k topra\u011Fa do\u011Fru, ard\u0131ndan embriyonik g\xF6vde yukar\u0131 do\u011Fru b\xFCy\xFCyerek gen\xE7 bitkiyi olu\u015Fturur."
+    timelineStart: 0.25
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "\u0130nteraktif Deney: Su, Oksijen, S\u0131cakl\u0131k ve I\u015F\u0131k"
+    description: "3D anahtarlara dokunarak fakt\xF6rleri a\xE7\u0131p kapat\u0131n! \xC7imlenme i\xE7in Su, Oksijen ve Uygun S\u0131cakl\u0131k \u015Fartt\u0131r; I\u015EI\u011EA \u0130HT\u0130YA\xC7 YOKTUR!"
+    timelineStart: 0.5
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  - title: "\xC7imlenme vs. Fotosentez: I\u015F\u0131k Ne Zaman Gerekir?"
+    description: "Tohum toprak alt\u0131ndayken \xE7eneklerdeki besini kullan\u0131r. Toprak \xFCst\xFCne \xE7\u0131k\u0131p ilk ye\u015Fil yapraklar olu\u015Ftu\u011Funda ise \u0131\u015F\u0131k ve CO2 ile fotosentez ba\u015Flar."
+    timelineStart: 0.75
+    narration: {fileID: 0}
+    narrationEN: {fileID: 0}
+  useTimeline: 1
+  playDuration: 20
+  autoPlayOnShow: 0
+  stepSeekDuration: 0.75
+  organicTemplate: {fileID: 2100000, guid: c80a585b037978646bb58c629c6e7fc7, type: 2}
+  hologramTemplate: {fileID: 2100000, guid: 904a131be319cc74fafb1c8a4cac0fcd, type: 2}
+  impulseTemplate: {fileID: 2100000, guid: b0f14f72bd223c34a8ea73589bcaf49b, type: 2}
+  calloutLineMaterial: {fileID: 2100000, guid: 81d7547cd5048994cba6677ac9f61448, type: 2}
