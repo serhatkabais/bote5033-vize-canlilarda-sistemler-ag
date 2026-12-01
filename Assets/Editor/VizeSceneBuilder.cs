@@ -2,9 +2,12 @@ using System;
 using System.Globalization;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Text;
 using System.Xml.Linq;
 using UnityEditor;
+using UnityEditor.Build;
+using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.Rendering;
@@ -334,6 +337,171 @@ namespace MuzafferHoca.AR.Vize.Editor
         {
             var p = so.FindProperty(propName);
             if (p != null && p.propertyType == SerializedPropertyType.Boolean) p.boolValue = val;
+        }
+
+        public static void BuildSignedAndroidApk()
+        {
+            // 1. On kontroller
+            if (!File.Exists(ScenePath))
+            {
+                Debug.LogError($"[VizeSceneBuilder] Sahne bulunamadi: {ScenePath}");
+                EditorApplication.Exit(1);
+                return;
+            }
+            if (!File.Exists("Assets/StreamingAssets/Vuforia/CanlilardaSistemler_Vize.xml") ||
+                !File.Exists("Assets/StreamingAssets/Vuforia/CanlilardaSistemler_Vize.dat"))
+            {
+                Debug.LogError("[VizeSceneBuilder] Vuforia StreamingAssets veritabani dosyalarindan biri eksik.");
+                EditorApplication.Exit(1);
+                return;
+            }
+            var cfg = AssetDatabase.LoadAssetAtPath<VuforiaConfiguration>("Assets/Resources/VuforiaConfiguration.asset");
+            if (cfg == null)
+            {
+                Debug.LogError("[VizeSceneBuilder] Assets/Resources/VuforiaConfiguration.asset bulunamadi.");
+                EditorApplication.Exit(1);
+                return;
+            }
+
+            var cfgSo = new SerializedObject(cfg);
+            string plainKey = cfgSo.FindProperty("vuforia.vuforiaLicenseKey")?.stringValue ?? string.Empty;
+            string ufoKey   = cfgSo.FindProperty("vuforia.ufoLicenseKey")?.stringValue ?? string.Empty;
+
+            if (string.IsNullOrEmpty(cfg.Vuforia.LicenseKey) && ufoKey.Length > 50)
+            {
+                string decoded = TryDecodeUfoLicenseKey(cfg.Vuforia, ufoKey);
+                if (!string.IsNullOrEmpty(decoded) && decoded.Length > 50)
+                {
+                    cfg.Vuforia.LicenseKey = decoded;
+                    SetStringProp(cfgSo, "vuforia.vuforiaLicenseKey", decoded);
+                    SetStringProp(cfgSo, "vuforia.ufoLicenseKey", string.Empty);
+                    cfgSo.ApplyModifiedPropertiesWithoutUndo();
+                    EditorUtility.SetDirty(cfg);
+                    AssetDatabase.SaveAssets();
+                    plainKey = decoded;
+                }
+            }
+
+            int runtimeLen = cfg.Vuforia.LicenseKey != null ? cfg.Vuforia.LicenseKey.Length : 0;
+            Debug.Log($"[VizeSceneBuilder] Lisans kontrolu: runtimeLen={runtimeLen}, plainLen={plainKey.Length}, ufoLen={ufoKey.Length}");
+            if (runtimeLen <= 50 && ufoKey.Length <= 50)
+            {
+                Debug.LogError("[VizeSceneBuilder] VuforiaConfiguration.asset icinde gecerli LicenseKey/ufoLicenseKey yok.");
+                EditorApplication.Exit(1);
+                return;
+            }
+
+            string outPath = Environment.GetEnvironmentVariable("VIZE_APK_OUTPUT");
+            string ksPath  = Environment.GetEnvironmentVariable("VIZE_KEYSTORE_PATH");
+            string ksPass  = Environment.GetEnvironmentVariable("VIZE_KEYSTORE_PASS");
+            string alias   = Environment.GetEnvironmentVariable("VIZE_KEY_ALIAS");
+            string keyPass = Environment.GetEnvironmentVariable("VIZE_KEY_PASS");
+
+            if (string.IsNullOrEmpty(outPath) || string.IsNullOrEmpty(ksPath) || !File.Exists(ksPath) ||
+                string.IsNullOrEmpty(ksPass) || string.IsNullOrEmpty(alias) || string.IsNullOrEmpty(keyPass))
+            {
+                Debug.LogError("[VizeSceneBuilder] VIZE_APK_OUTPUT / keystore ortam degiskenleri eksik veya dosya bulunamadi.");
+                EditorApplication.Exit(1);
+                return;
+            }
+
+            Directory.CreateDirectory(Path.GetDirectoryName(outPath));
+
+            try
+            {
+                if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.Android)
+                    EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTargetGroup.Android, BuildTarget.Android);
+
+                PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android, ScriptingImplementation.IL2CPP);
+                PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+                PlayerSettings.Android.minSdkVersion = (AndroidSdkVersions)29;
+                PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, false);
+                PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { GraphicsDeviceType.OpenGLES3 });
+
+                PlayerSettings.Android.useCustomKeystore = true;
+                PlayerSettings.Android.keystoreName = ksPath;
+                PlayerSettings.Android.keystorePass = ksPass;
+                PlayerSettings.Android.keyaliasName = alias;
+                PlayerSettings.Android.keyaliasPass = keyPass;
+                EditorUserBuildSettings.buildAppBundle = false;
+
+                EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
+
+                var opts = new BuildPlayerOptions
+                {
+                    scenes = new[] { ScenePath },
+                    locationPathName = outPath,
+                    target = BuildTarget.Android,
+                    options = BuildOptions.None
+                };
+
+                BuildReport report = BuildPipeline.BuildPlayer(opts);
+                BuildSummary summary = report.summary;
+                if (summary.result == BuildResult.Succeeded)
+                {
+                    Debug.Log($"[VizeSceneBuilder] APK_BUILD_OK | size={summary.totalSize} bytes | warnings={summary.totalWarnings} | time={summary.totalTime.TotalSeconds:F1}s");
+                }
+                else
+                {
+                    Debug.LogError($"[VizeSceneBuilder] APK_BUILD_FAILED: {summary.result} | errors={summary.totalErrors} | warnings={summary.totalWarnings}");
+                    EditorApplication.Exit(1);
+                }
+            }
+            finally
+            {
+                PlayerSettings.Android.useCustomKeystore = false;
+                PlayerSettings.Android.keystoreName = string.Empty;
+                PlayerSettings.Android.keystorePass = string.Empty;
+                PlayerSettings.Android.keyaliasName = string.Empty;
+                PlayerSettings.Android.keyaliasPass = string.Empty;
+                AssetDatabase.SaveAssets();
+            }
+        }
+
+        static string TryDecodeUfoLicenseKey(object genericVuforiaCfg, string ufoKey)
+        {
+            const BindingFlags flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static;
+            var candidateAssemblies = new[] { typeof(VuforiaConfiguration).Assembly }
+                .Concat(AppDomain.CurrentDomain.GetAssemblies()
+                    .Where(a => a.GetName().Name.StartsWith("Vuforia", StringComparison.OrdinalIgnoreCase)))
+                .Distinct();
+
+            foreach (var asm in candidateAssemblies)
+            {
+                Type[] types;
+                try { types = asm.GetTypes(); }
+                catch (ReflectionTypeLoadException ex) { types = ex.Types.Where(t => t != null).ToArray(); }
+
+                foreach (var t in types)
+                {
+                    foreach (var mi in t.GetMethods(flags))
+                    {
+                        if (!string.Equals(mi.Name, "DecodeLicenseKey", StringComparison.Ordinal))
+                            continue;
+
+                        try
+                        {
+                            var ps = mi.GetParameters();
+                            if (ps.Length == 1 && ps[0].ParameterType == typeof(string) && mi.ReturnType == typeof(string))
+                            {
+                                object target = mi.IsStatic ? null : (t.IsInstanceOfType(genericVuforiaCfg) ? genericVuforiaCfg : null);
+                                if (mi.IsStatic || target != null)
+                                    return mi.Invoke(target, new object[] { ufoKey }) as string;
+                            }
+                            else if (ps.Length == 0 && !mi.IsStatic && t.IsInstanceOfType(genericVuforiaCfg))
+                            {
+                                mi.Invoke(genericVuforiaCfg, null);
+                                return VuforiaConfiguration.Instance?.Vuforia?.LicenseKey;
+                            }
+                        }
+                        catch
+                        {
+                            // Ignore overload mismatch
+                        }
+                    }
+                }
+            }
+            return null;
         }
     }
 }
