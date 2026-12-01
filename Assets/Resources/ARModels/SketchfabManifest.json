@@ -1,0 +1,2336 @@
+{
+  "models": [
+    {
+      "assetName": "SF_Amoeba",
+      "faces": 8704,
+      "meshNames": [
+        "Object_11.001",
+        "Object_13.001",
+        "Object_15.001",
+        "Object_17.001",
+        "Object_19.001",
+        "Object_5.001",
+        "Object_7.001",
+        "Object_9.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Amoeba__Mat_0",
+          "origName": "blinn5",
+          "baseColor": [
+            0.03205129876732826,
+            0.03205129876732826,
+            0.03205129876732826,
+            1.0
+          ],
+          "roughness": 0.7487670183181763,
+          "metallic": 0.5,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Amoeba__Mat_1",
+          "origName": "blinn2",
+          "baseColor": [
+            0.12426699697971344,
+            0.12820500135421753,
+            0.04846160113811493,
+            1.0
+          ],
+          "roughness": 0.7222149968147278,
+          "metallic": 0.5,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Amoeba__Mat_2",
+          "origName": "blinn1",
+          "baseColor": [
+            0.3590709865093231,
+            0.33079400658607483,
+            0.16537900269031525,
+            0.30000001192092896
+          ],
+          "roughness": 0.7487670183181763,
+          "metallic": 0.5,
+          "alphaMode": "BLEND",
+          "alphaCutoff": 0.0,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Amoeba__Mat_3",
+          "origName": "blinn4",
+          "baseColor": [
+            0.012820499949157238,
+            0.008893869817256927,
+            0.0,
+            0.544871985912323
+          ],
+          "roughness": 0.8532869815826416,
+          "metallic": 0.5,
+          "alphaMode": "BLEND",
+          "alphaCutoff": 0.0,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Apple",
+      "faces": 470,
+      "meshNames": [
+        "Apple Cut Low.001_Apple Baked_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Apple__Mat_0",
+          "origName": "Apple_Baked",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Apple__Mat_0__Albedo.png",
+          "normalTex": "SF_Apple__Mat_0__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_AppleCut",
+      "faces": 2146,
+      "meshNames": [
+        "APPLE_red_Bitten_red_apple_2_texture_0.001",
+        "APPLE_red_Cut_red_apple_4_texture_0.001",
+        "APPLE_red_Half_red_apple_3_texture_0.001",
+        "APPLE_red_Piece_red_apple_6_texture_0.001",
+        "APPLE_red_Rotten_red_apple_5_texture_0.001",
+        "APPLE_red_whole_red_apple_1_texture_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_AppleCut__Mat_0",
+          "origName": "red_apple_2_texture",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_AppleCut__Mat_0__Albedo.png",
+          "normalTex": "SF_AppleCut__Mat_0__Normal.png"
+        },
+        {
+          "slotKey": "SF_AppleCut__Mat_1",
+          "origName": "red_apple_4_texture",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_AppleCut__Mat_1__Albedo.png",
+          "normalTex": "SF_AppleCut__Mat_1__Normal.png"
+        },
+        {
+          "slotKey": "SF_AppleCut__Mat_2",
+          "origName": "red_apple_3_texture",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_AppleCut__Mat_2__Albedo.png",
+          "normalTex": "SF_AppleCut__Mat_2__Normal.png"
+        },
+        {
+          "slotKey": "SF_AppleCut__Mat_3",
+          "origName": "red_apple_6_texture",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_AppleCut__Mat_3__Albedo.png",
+          "normalTex": "SF_AppleCut__Mat_3__Normal.png"
+        },
+        {
+          "slotKey": "SF_AppleCut__Mat_4",
+          "origName": "red_apple_5_texture",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_AppleCut__Mat_4__Albedo.png",
+          "normalTex": "SF_AppleCut__Mat_4__Normal.png"
+        },
+        {
+          "slotKey": "SF_AppleCut__Mat_5",
+          "origName": "red_apple_1_texture",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_AppleCut__Mat_5__Albedo.png",
+          "normalTex": "SF_AppleCut__Mat_5__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_BeanSprout",
+      "faces": 14906,
+      "meshNames": [
+        "defaultMaterial.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_BeanSprout__Mat_0",
+          "origName": "defaultMat_1001",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_BeanSprout__Mat_0__Albedo.png",
+          "normalTex": "SF_BeanSprout__Mat_0__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_BrainVascular",
+      "faces": 25996,
+      "meshNames": [
+        "Lobe_Cerebllum_1_0.001",
+        "Lobe_Cerebllum_2_0.001",
+        "Lobe_Lobe_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_BrainVascular__Mat_0",
+          "origName": "Cerebllum_1",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_BrainVascular__Mat_0__Albedo.png",
+          "normalTex": "SF_BrainVascular__Mat_0__Normal.png"
+        },
+        {
+          "slotKey": "SF_BrainVascular__Mat_1",
+          "origName": "Cerebllum_2",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_BrainVascular__Mat_1__Albedo.png",
+          "normalTex": "SF_BrainVascular__Mat_1__Normal.png"
+        },
+        {
+          "slotKey": "SF_BrainVascular__Mat_2",
+          "origName": "Lobe",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_BrainVascular__Mat_2__Albedo.png",
+          "normalTex": "SF_BrainVascular__Mat_2__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Butterfly",
+      "faces": 26365,
+      "meshNames": [
+        "Object_10.001",
+        "Object_102.001",
+        "Object_105.001",
+        "Object_108.001",
+        "Object_12.001",
+        "Object_14.001",
+        "Object_16.001",
+        "Object_22.001",
+        "Object_24.001",
+        "Object_26.001",
+        "Object_28.001",
+        "Object_3.001",
+        "Object_30.001",
+        "Object_37.001",
+        "Object_39.001",
+        "Object_41.001",
+        "Object_43.001",
+        "Object_49.001",
+        "Object_51.001",
+        "Object_53.001",
+        "Object_55.001",
+        "Object_61.001",
+        "Object_63.001",
+        "Object_65.001",
+        "Object_67.001",
+        "Object_73.001",
+        "Object_75.001",
+        "Object_77.001",
+        "Object_79.001",
+        "Object_81.001",
+        "Object_85.001",
+        "Object_88.001",
+        "Object_91.001",
+        "Object_94.001",
+        "Object_96.001",
+        "Object_99.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Butterfly__Mat_0",
+          "origName": "BUTTPIEZ",
+          "baseColor": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Butterfly__Mat_1",
+          "origName": "BUTTWIBA",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "BLEND",
+          "alphaCutoff": 0.0,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Butterfly__Mat_1__Albedo.png",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Butterfly__Mat_2",
+          "origName": "BUTTWIFR",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "BLEND",
+          "alphaCutoff": 0.0,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Butterfly__Mat_2__Albedo.png",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Butterfly__Mat_3",
+          "origName": "BUTTBODY",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Butterfly__Mat_3__Albedo.png",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Butterfly__Mat_4",
+          "origName": "BUTTEYE",
+          "baseColor": [
+            0.0784313976764679,
+            0.007843139581382275,
+            0.07450979948043823,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Butterfly__Mat_5",
+          "origName": "BUTTFACE",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Butterfly__Mat_5__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Caterpillar",
+      "faces": 5874,
+      "meshNames": [
+        "Object_2.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Caterpillar__Mat_0",
+          "origName": "Textured",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Caterpillar__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Fetus",
+      "faces": 13968,
+      "meshNames": [
+        "Mesh (2)_SKIN_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Fetus__Mat_0",
+          "origName": "SKIN",
+          "baseColor": [
+            0.546972930431366,
+            0.12753917276859283,
+            0.05389746278524399,
+            1.0
+          ],
+          "roughness": 0.7969548106193542,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": false,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_FlowerAnatomy",
+      "faces": 21798,
+      "meshNames": [
+        "flower_flower_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_FlowerAnatomy__Mat_0",
+          "origName": "flower",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_FlowerAnatomy__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Heart",
+      "faces": 22562,
+      "meshNames": [
+        "hart:ZBrush_defualt_group_Heart Tex_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Heart__Mat_0",
+          "origName": "Heart_Tex",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Heart__Mat_0__Albedo.png",
+          "normalTex": "SF_Heart__Mat_0__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_HoneyBee",
+      "faces": 25999,
+      "meshNames": [
+        "Object_9.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_HoneyBee__Mat_0",
+          "origName": "material",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_HoneyBee__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_HydraPolyp",
+      "faces": 20550,
+      "meshNames": [
+        "Object_4.001",
+        "Object_5.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_HydraPolyp__Mat_0",
+          "origName": "Anemone01___Default",
+          "baseColor": [
+            0.6901999711990356,
+            0.2549000084400177,
+            0.7685999870300293,
+            1.0
+          ],
+          "roughness": 0.9699479937553406,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_HydraPolyp__Mat_1",
+          "origName": "Anemone02___Default",
+          "baseColor": [
+            0.513700008392334,
+            0.9646999835968018,
+            0.5372999906539917,
+            1.0
+          ],
+          "roughness": 0.9699479937553406,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_KidneysAdrenal",
+      "faces": 25999,
+      "meshNames": [
+        "Group12708_Kidney Tex_0.001",
+        "kidney02:kidney03:Group12708_Kidney Tex_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_KidneysAdrenal__Mat_0",
+          "origName": "Kidney_Tex",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_KidneysAdrenal__Mat_0__Albedo.png",
+          "normalTex": "SF_KidneysAdrenal__Mat_0__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_MaleRepro",
+      "faces": 26058,
+      "meshNames": [
+        "bladder.001_male reproductive system_0.001",
+        "bladder_male reproductive system_0.001",
+        "Cube.001_male reproductive system_0.001",
+        "Cube.002_male reproductive system_0.001",
+        "Cube_male reproductive system_0.001",
+        "Plane.001_male reproductive system_0.001",
+        "Plane.002_male reproductive system_0.001",
+        "Plane.003_male reproductive system_0.001",
+        "Plane.004_male reproductive system_0.001",
+        "Plane.005_male reproductive system_0.001",
+        "Plane.006_male reproductive system_0.001",
+        "Plane.007_male reproductive system_0.001",
+        "Plane.008_male reproductive system_0.001",
+        "polySurface286.001_male reproductive system_0.001",
+        "polySurface286_male reproductive system_0.001",
+        "Sphere_male reproductive system_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_MaleRepro__Mat_0",
+          "origName": "male_reproductive_system",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.03613438829779625,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_MaleRepro__Mat_0__Albedo.png",
+          "normalTex": "SF_MaleRepro__Mat_0__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_NervousBody",
+      "faces": 25998,
+      "meshNames": [
+        "Object_4.001",
+        "Object_5.001",
+        "Object_6.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_NervousBody__Mat_0",
+          "origName": "material_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 1.0,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_NervousBody__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Neuron",
+      "faces": 70565,
+      "meshNames": [
+        "Object_1001.001",
+        "Object_1003.001",
+        "Object_1005.001",
+        "Object_1007.001",
+        "Object_1009.001",
+        "Object_101.001",
+        "Object_1011.001",
+        "Object_1013.001",
+        "Object_1015.001",
+        "Object_1017.001",
+        "Object_1019.001",
+        "Object_1021.001",
+        "Object_1023.001",
+        "Object_1025.001",
+        "Object_1027.001",
+        "Object_1029.001",
+        "Object_103.001",
+        "Object_1031.001",
+        "Object_1033.001",
+        "Object_1035.001",
+        "Object_1037.001",
+        "Object_1039.001",
+        "Object_1041.001",
+        "Object_1043.001",
+        "Object_1045.001",
+        "Object_1047.001",
+        "Object_1049.001",
+        "Object_105.001",
+        "Object_1051.001",
+        "Object_1053.001",
+        "Object_1055.001",
+        "Object_1057.001",
+        "Object_1059.001",
+        "Object_1061.001",
+        "Object_1063.001",
+        "Object_1065.001",
+        "Object_1067.001",
+        "Object_1069.001",
+        "Object_107.001",
+        "Object_1071.001",
+        "Object_1073.001",
+        "Object_1075.001",
+        "Object_1077.001",
+        "Object_1079.001",
+        "Object_1081.001",
+        "Object_1083.001",
+        "Object_1085.001",
+        "Object_1087.001",
+        "Object_1089.001",
+        "Object_109.001",
+        "Object_1091.001",
+        "Object_1093.001",
+        "Object_1095.001",
+        "Object_1097.001",
+        "Object_1099.001",
+        "Object_11.001",
+        "Object_1101.001",
+        "Object_1103.001",
+        "Object_1105.001",
+        "Object_1107.001",
+        "Object_1109.001",
+        "Object_111.001",
+        "Object_1111.001",
+        "Object_1113.001",
+        "Object_1115.001",
+        "Object_1117.001",
+        "Object_1119.001",
+        "Object_1121.001",
+        "Object_1123.001",
+        "Object_1125.001",
+        "Object_1127.001",
+        "Object_1129.001",
+        "Object_113.001",
+        "Object_1131.001",
+        "Object_1133.001",
+        "Object_1135.001",
+        "Object_1137.001",
+        "Object_1139.001",
+        "Object_1141.001",
+        "Object_1143.001",
+        "Object_1145.001",
+        "Object_1147.001",
+        "Object_1149.001",
+        "Object_115.001",
+        "Object_1151.001",
+        "Object_1153.001",
+        "Object_1155.001",
+        "Object_1157.001",
+        "Object_1159.001",
+        "Object_1161.001",
+        "Object_1163.001",
+        "Object_1165.001",
+        "Object_1167.001",
+        "Object_1169.001",
+        "Object_117.001",
+        "Object_1171.001",
+        "Object_1173.001",
+        "Object_1175.001",
+        "Object_1177.001",
+        "Object_1179.001",
+        "Object_1181.001",
+        "Object_1183.001",
+        "Object_1185.001",
+        "Object_1187.001",
+        "Object_1189.001",
+        "Object_119.001",
+        "Object_1190.001",
+        "Object_1192.001",
+        "Object_1194.001",
+        "Object_1196.001",
+        "Object_1198.001",
+        "Object_1200.001",
+        "Object_1202.001",
+        "Object_1204.001",
+        "Object_1206.001",
+        "Object_1208.001",
+        "Object_121.001",
+        "Object_1210.001",
+        "Object_1212.001",
+        "Object_1214.001",
+        "Object_1216.001",
+        "Object_1218.001",
+        "Object_1220.001",
+        "Object_1222.001",
+        "Object_1224.001",
+        "Object_1226.001",
+        "Object_1228.001",
+        "Object_123.001",
+        "Object_1230.001",
+        "Object_1232.001",
+        "Object_1234.001",
+        "Object_1236.001",
+        "Object_1238.001",
+        "Object_1240.001",
+        "Object_1242.001",
+        "Object_1244.001",
+        "Object_1246.001",
+        "Object_1248.001",
+        "Object_125.001",
+        "Object_1250.001",
+        "Object_1252.001",
+        "Object_1254.001",
+        "Object_1256.001",
+        "Object_1258.001",
+        "Object_1260.001",
+        "Object_127.001",
+        "Object_129.001",
+        "Object_13.001",
+        "Object_131.001",
+        "Object_133.001",
+        "Object_135.001",
+        "Object_137.001",
+        "Object_139.001",
+        "Object_141.001",
+        "Object_143.001",
+        "Object_145.001",
+        "Object_147.001",
+        "Object_149.001",
+        "Object_15.001",
+        "Object_151.001",
+        "Object_153.001",
+        "Object_155.001",
+        "Object_157.001",
+        "Object_159.001",
+        "Object_161.001",
+        "Object_163.001",
+        "Object_165.001",
+        "Object_167.001",
+        "Object_169.001",
+        "Object_17.001",
+        "Object_171.001",
+        "Object_173.001",
+        "Object_175.001",
+        "Object_177.001",
+        "Object_179.001",
+        "Object_181.001",
+        "Object_183.001",
+        "Object_185.001",
+        "Object_187.001",
+        "Object_189.001",
+        "Object_19.001",
+        "Object_191.001",
+        "Object_193.001",
+        "Object_195.001",
+        "Object_197.001",
+        "Object_199.001",
+        "Object_201.001",
+        "Object_203.001",
+        "Object_205.001",
+        "Object_207.001",
+        "Object_209.001",
+        "Object_21.001",
+        "Object_211.001",
+        "Object_213.001",
+        "Object_215.001",
+        "Object_217.001",
+        "Object_219.001",
+        "Object_221.001",
+        "Object_223.001",
+        "Object_225.001",
+        "Object_227.001",
+        "Object_229.001",
+        "Object_23.001",
+        "Object_231.001",
+        "Object_233.001",
+        "Object_235.001",
+        "Object_237.001",
+        "Object_239.001",
+        "Object_241.001",
+        "Object_243.001",
+        "Object_245.001",
+        "Object_247.001",
+        "Object_249.001",
+        "Object_25.001",
+        "Object_251.001",
+        "Object_253.001",
+        "Object_255.001",
+        "Object_257.001",
+        "Object_259.001",
+        "Object_261.001",
+        "Object_263.001",
+        "Object_265.001",
+        "Object_267.001",
+        "Object_269.001",
+        "Object_27.001",
+        "Object_271.001",
+        "Object_273.001",
+        "Object_275.001",
+        "Object_277.001",
+        "Object_279.001",
+        "Object_281.001",
+        "Object_283.001",
+        "Object_285.001",
+        "Object_287.001",
+        "Object_289.001",
+        "Object_29.001",
+        "Object_291.001",
+        "Object_293.001",
+        "Object_295.001",
+        "Object_297.001",
+        "Object_299.001",
+        "Object_301.001",
+        "Object_303.001",
+        "Object_305.001",
+        "Object_307.001",
+        "Object_309.001",
+        "Object_31.001",
+        "Object_311.001",
+        "Object_313.001",
+        "Object_315.001",
+        "Object_317.001",
+        "Object_319.001",
+        "Object_321.001",
+        "Object_323.001",
+        "Object_325.001",
+        "Object_327.001",
+        "Object_329.001",
+        "Object_33.001",
+        "Object_331.001",
+        "Object_333.001",
+        "Object_335.001",
+        "Object_337.001",
+        "Object_339.001",
+        "Object_341.001",
+        "Object_343.001",
+        "Object_345.001",
+        "Object_347.001",
+        "Object_349.001",
+        "Object_35.001",
+        "Object_351.001",
+        "Object_353.001",
+        "Object_355.001",
+        "Object_357.001",
+        "Object_359.001",
+        "Object_361.001",
+        "Object_363.001",
+        "Object_365.001",
+        "Object_367.001",
+        "Object_369.001",
+        "Object_37.001",
+        "Object_371.001",
+        "Object_373.001",
+        "Object_375.001",
+        "Object_377.001",
+        "Object_379.001",
+        "Object_381.001",
+        "Object_383.001",
+        "Object_385.001",
+        "Object_387.001",
+        "Object_389.001",
+        "Object_39.001",
+        "Object_391.001",
+        "Object_393.001",
+        "Object_395.001",
+        "Object_397.001",
+        "Object_399.001",
+        "Object_4.001",
+        "Object_401.001",
+        "Object_403.001",
+        "Object_405.001",
+        "Object_407.001",
+        "Object_409.001",
+        "Object_41.001",
+        "Object_411.001",
+        "Object_413.001",
+        "Object_415.001",
+        "Object_417.001",
+        "Object_419.001",
+        "Object_421.001",
+        "Object_423.001",
+        "Object_425.001",
+        "Object_427.001",
+        "Object_429.001",
+        "Object_43.001",
+        "Object_431.001",
+        "Object_433.001",
+        "Object_435.001",
+        "Object_437.001",
+        "Object_439.001",
+        "Object_441.001",
+        "Object_443.001",
+        "Object_445.001",
+        "Object_447.001",
+        "Object_449.001",
+        "Object_45.001",
+        "Object_451.001",
+        "Object_453.001",
+        "Object_455.001",
+        "Object_457.001",
+        "Object_459.001",
+        "Object_461.001",
+        "Object_463.001",
+        "Object_465.001",
+        "Object_467.001",
+        "Object_469.001",
+        "Object_47.001",
+        "Object_471.001",
+        "Object_473.001",
+        "Object_475.001",
+        "Object_477.001",
+        "Object_479.001",
+        "Object_481.001",
+        "Object_483.001",
+        "Object_485.001",
+        "Object_487.001",
+        "Object_489.001",
+        "Object_49.001",
+        "Object_491.001",
+        "Object_493.001",
+        "Object_495.001",
+        "Object_497.001",
+        "Object_499.001",
+        "Object_5.001",
+        "Object_501.001",
+        "Object_503.001",
+        "Object_505.001",
+        "Object_507.001",
+        "Object_509.001",
+        "Object_51.001",
+        "Object_511.001",
+        "Object_513.001",
+        "Object_515.001",
+        "Object_517.001",
+        "Object_519.001",
+        "Object_521.001",
+        "Object_523.001",
+        "Object_525.001",
+        "Object_527.001",
+        "Object_529.001",
+        "Object_53.001",
+        "Object_531.001",
+        "Object_533.001",
+        "Object_535.001",
+        "Object_537.001",
+        "Object_539.001",
+        "Object_541.001",
+        "Object_543.001",
+        "Object_545.001",
+        "Object_547.001",
+        "Object_549.001",
+        "Object_55.001",
+        "Object_551.001",
+        "Object_553.001",
+        "Object_555.001",
+        "Object_557.001",
+        "Object_559.001",
+        "Object_561.001",
+        "Object_563.001",
+        "Object_565.001",
+        "Object_567.001",
+        "Object_569.001",
+        "Object_57.001",
+        "Object_571.001",
+        "Object_573.001",
+        "Object_575.001",
+        "Object_577.001",
+        "Object_579.001",
+        "Object_581.001",
+        "Object_583.001",
+        "Object_585.001",
+        "Object_587.001",
+        "Object_589.001",
+        "Object_59.001",
+        "Object_591.001",
+        "Object_593.001",
+        "Object_595.001",
+        "Object_597.001",
+        "Object_599.001",
+        "Object_601.001",
+        "Object_603.001",
+        "Object_605.001",
+        "Object_607.001",
+        "Object_609.001",
+        "Object_61.001",
+        "Object_611.001",
+        "Object_613.001",
+        "Object_615.001",
+        "Object_617.001",
+        "Object_619.001",
+        "Object_621.001",
+        "Object_623.001",
+        "Object_625.001",
+        "Object_627.001",
+        "Object_629.001",
+        "Object_63.001",
+        "Object_631.001",
+        "Object_633.001",
+        "Object_635.001",
+        "Object_637.001",
+        "Object_639.001",
+        "Object_641.001",
+        "Object_643.001",
+        "Object_645.001",
+        "Object_647.001",
+        "Object_649.001",
+        "Object_65.001",
+        "Object_651.001",
+        "Object_653.001",
+        "Object_655.001",
+        "Object_657.001",
+        "Object_659.001",
+        "Object_661.001",
+        "Object_663.001",
+        "Object_665.001",
+        "Object_667.001",
+        "Object_669.001",
+        "Object_67.001",
+        "Object_671.001",
+        "Object_673.001",
+        "Object_675.001",
+        "Object_677.001",
+        "Object_679.001",
+        "Object_681.001",
+        "Object_683.001",
+        "Object_685.001",
+        "Object_687.001",
+        "Object_689.001",
+        "Object_69.001",
+        "Object_691.001",
+        "Object_693.001",
+        "Object_695.001",
+        "Object_697.001",
+        "Object_699.001",
+        "Object_7.001",
+        "Object_701.001",
+        "Object_703.001",
+        "Object_705.001",
+        "Object_707.001",
+        "Object_709.001",
+        "Object_71.001",
+        "Object_711.001",
+        "Object_713.001",
+        "Object_715.001",
+        "Object_717.001",
+        "Object_719.001",
+        "Object_721.001",
+        "Object_723.001",
+        "Object_725.001",
+        "Object_727.001",
+        "Object_729.001",
+        "Object_73.001",
+        "Object_731.001",
+        "Object_733.001",
+        "Object_735.001",
+        "Object_737.001",
+        "Object_739.001",
+        "Object_741.001",
+        "Object_743.001",
+        "Object_745.001",
+        "Object_747.001",
+        "Object_749.001",
+        "Object_75.001",
+        "Object_751.001",
+        "Object_753.001",
+        "Object_755.001",
+        "Object_757.001",
+        "Object_759.001",
+        "Object_761.001",
+        "Object_763.001",
+        "Object_765.001",
+        "Object_767.001",
+        "Object_769.001",
+        "Object_77.001",
+        "Object_771.001",
+        "Object_773.001",
+        "Object_775.001",
+        "Object_777.001",
+        "Object_779.001",
+        "Object_781.001",
+        "Object_783.001",
+        "Object_785.001",
+        "Object_787.001",
+        "Object_789.001",
+        "Object_79.001",
+        "Object_791.001",
+        "Object_793.001",
+        "Object_795.001",
+        "Object_797.001",
+        "Object_799.001",
+        "Object_801.001",
+        "Object_803.001",
+        "Object_805.001",
+        "Object_807.001",
+        "Object_809.001",
+        "Object_81.001",
+        "Object_811.001",
+        "Object_813.001",
+        "Object_815.001",
+        "Object_817.001",
+        "Object_819.001",
+        "Object_821.001",
+        "Object_823.001",
+        "Object_825.001",
+        "Object_827.001",
+        "Object_829.001",
+        "Object_83.001",
+        "Object_831.001",
+        "Object_833.001",
+        "Object_835.001",
+        "Object_837.001",
+        "Object_839.001",
+        "Object_841.001",
+        "Object_843.001",
+        "Object_845.001",
+        "Object_847.001",
+        "Object_849.001",
+        "Object_85.001",
+        "Object_851.001",
+        "Object_853.001",
+        "Object_855.001",
+        "Object_857.001",
+        "Object_859.001",
+        "Object_861.001",
+        "Object_863.001",
+        "Object_865.001",
+        "Object_867.001",
+        "Object_869.001",
+        "Object_87.001",
+        "Object_871.001",
+        "Object_873.001",
+        "Object_875.001",
+        "Object_877.001",
+        "Object_879.001",
+        "Object_881.001",
+        "Object_883.001",
+        "Object_885.001",
+        "Object_887.001",
+        "Object_889.001",
+        "Object_89.001",
+        "Object_891.001",
+        "Object_893.001",
+        "Object_895.001",
+        "Object_897.001",
+        "Object_899.001",
+        "Object_9.001",
+        "Object_901.001",
+        "Object_903.001",
+        "Object_905.001",
+        "Object_907.001",
+        "Object_909.001",
+        "Object_91.001",
+        "Object_911.001",
+        "Object_913.001",
+        "Object_915.001",
+        "Object_917.001",
+        "Object_919.001",
+        "Object_921.001",
+        "Object_923.001",
+        "Object_925.001",
+        "Object_927.001",
+        "Object_929.001",
+        "Object_93.001",
+        "Object_931.001",
+        "Object_933.001",
+        "Object_935.001",
+        "Object_937.001",
+        "Object_939.001",
+        "Object_941.001",
+        "Object_943.001",
+        "Object_945.001",
+        "Object_947.001",
+        "Object_949.001",
+        "Object_95.001",
+        "Object_951.001",
+        "Object_953.001",
+        "Object_955.001",
+        "Object_957.001",
+        "Object_959.001",
+        "Object_961.001",
+        "Object_963.001",
+        "Object_965.001",
+        "Object_967.001",
+        "Object_969.001",
+        "Object_97.001",
+        "Object_971.001",
+        "Object_973.001",
+        "Object_975.001",
+        "Object_977.001",
+        "Object_979.001",
+        "Object_981.001",
+        "Object_983.001",
+        "Object_985.001",
+        "Object_987.001",
+        "Object_989.001",
+        "Object_99.001",
+        "Object_991.001",
+        "Object_993.001",
+        "Object_995.001",
+        "Object_997.001",
+        "Object_999.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Neuron__Mat_0",
+          "origName": "Dendrite_DarkRed",
+          "baseColor": [
+            0.30000001192092896,
+            0.03999999910593033,
+            0.05999999865889549,
+            1.0
+          ],
+          "roughness": 0.3499999940395355,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_1",
+          "origName": "Axon_LightBlue",
+          "baseColor": [
+            0.550000011920929,
+            0.699999988079071,
+            0.800000011920929,
+            1.0
+          ],
+          "roughness": 0.3499999940395355,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_2",
+          "origName": "Myelin_SteelBlue",
+          "baseColor": [
+            0.4000000059604645,
+            0.6000000238418579,
+            0.75,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_3",
+          "origName": "NodeRanvier_Red",
+          "baseColor": [
+            0.550000011920929,
+            0.15000000596046448,
+            0.15000000596046448,
+            1.0
+          ],
+          "roughness": 0.4000000059604645,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_4",
+          "origName": "RoughER_Lavender",
+          "baseColor": [
+            0.44999998807907104,
+            0.25,
+            0.6499999761581421,
+            1.0
+          ],
+          "roughness": 0.3499999940395355,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_5",
+          "origName": "Ribosome_Yellow",
+          "baseColor": [
+            0.949999988079071,
+            0.6499999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_6",
+          "origName": "Nucleus_Violet",
+          "baseColor": [
+            0.3499999940395355,
+            0.07999999821186066,
+            0.550000011920929,
+            1.0
+          ],
+          "roughness": 0.25,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_7",
+          "origName": "NucleusRim_DarkPurple",
+          "baseColor": [
+            0.20000000298023224,
+            0.03999999910593033,
+            0.3199999928474426,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_8",
+          "origName": "Nucleoplasm_Gold",
+          "baseColor": [
+            0.8500000238418579,
+            0.6499999761581421,
+            0.10000000149011612,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_9",
+          "origName": "Golgi_Teal",
+          "baseColor": [
+            0.05000000074505806,
+            0.44999998807907104,
+            0.5,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_10",
+          "origName": "Mito_Cristae_DarkOrange",
+          "baseColor": [
+            0.550000011920929,
+            0.25,
+            0.019999999552965164,
+            1.0
+          ],
+          "roughness": 0.3499999940395355,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_11",
+          "origName": "Nucleolus_Olive",
+          "baseColor": [
+            0.25,
+            0.2800000011920929,
+            0.05000000074505806,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_12",
+          "origName": "SmoothER_Green",
+          "baseColor": [
+            0.15000000596046448,
+            0.44999998807907104,
+            0.20000000298023224,
+            1.0
+          ],
+          "roughness": 0.3499999940395355,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_13",
+          "origName": "Mito_Orange",
+          "baseColor": [
+            0.8500000238418579,
+            0.5,
+            0.05000000074505806,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_14",
+          "origName": "Soma_Maroon",
+          "baseColor": [
+            0.25,
+            0.019999999552965164,
+            0.05000000074505806,
+            1.0
+          ],
+          "roughness": 0.30000001192092896,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Neuron__Mat_15",
+          "origName": "CutRim_LightRed",
+          "baseColor": [
+            0.6499999761581421,
+            0.15000000596046448,
+            0.18000000715255737,
+            1.0
+          ],
+          "roughness": 0.25,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Pancreas",
+      "faces": 25995,
+      "meshNames": [
+        "Object_2.001",
+        "Object_3.001",
+        "Object_4.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Pancreas__Mat_0",
+          "origName": "object_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 1.0,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Pancreas__Mat_0__Albedo.png",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Pancreas__Mat_1",
+          "origName": "object_1",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.6194820404052734,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Pancreas__Mat_1__Albedo.png",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Pancreas__Mat_2",
+          "origName": "object_2",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.5424492359161377,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Pancreas__Mat_2__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_SeedGermination",
+      "faces": 9433,
+      "meshNames": [
+        "0.001",
+        "Seed_Scene_-_Root_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_SeedGermination__Mat_0",
+          "origName": "Scene_-_Root",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.7470178008079529,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_SeedGermination__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Sperm",
+      "faces": 2794,
+      "meshNames": [
+        "Sperm_Sperm_0.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Sperm__Mat_0",
+          "origName": "Sperm",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.42,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": false,
+          "useVertexColor": false,
+          "albedoTex": "SF_Sperm__Mat_0__Albedo.png",
+          "normalTex": "SF_Sperm__Mat_0__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Starfish",
+      "faces": 25994,
+      "meshNames": [
+        "Object_10.001",
+        "Object_11.001",
+        "Object_12.001",
+        "Object_13.001",
+        "Object_14.001",
+        "Object_15.001",
+        "Object_16.001",
+        "Object_17.001",
+        "Object_18.001",
+        "Object_19.001",
+        "Object_2.001",
+        "Object_20.001",
+        "Object_21.001",
+        "Object_22.001",
+        "Object_23.001",
+        "Object_24.001",
+        "Object_3.001",
+        "Object_4.001",
+        "Object_5.001",
+        "Object_6.001",
+        "Object_7.001",
+        "Object_8.001",
+        "Object_9.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Starfish__Mat_0",
+          "origName": "material_0.007",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.45227745175361633,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Starfish__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Strawberry",
+      "faces": 25999,
+      "meshNames": [
+        "Object_2.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Strawberry__Mat_0",
+          "origName": "material_1",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 1.0,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Strawberry__Mat_0__Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Tadpole",
+      "faces": 3026,
+      "meshNames": [
+        "Icosphere.001",
+        "Object_22.001",
+        "Object_23.001",
+        "Object_24.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Tadpole__Mat_0",
+          "origName": "DefaultMat",
+          "baseColor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Tadpole__Mat_1",
+          "origName": "Material_36",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.0,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Tadpole__Mat_1__Albedo.png",
+          "normalTex": "SF_Tadpole__Mat_1__Normal.png"
+        },
+        {
+          "slotKey": "SF_Tadpole__Mat_2",
+          "origName": "Material_37",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.0,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Tadpole__Mat_2__Albedo.png",
+          "normalTex": "SF_Tadpole__Mat_2__Normal.png"
+        },
+        {
+          "slotKey": "SF_Tadpole__Mat_3",
+          "origName": "Material_38",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.0960002914071083,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "SF_Tadpole__Mat_3__Albedo.png",
+          "normalTex": "SF_Tadpole__Mat_3__Normal.png"
+        }
+      ]
+    },
+    {
+      "assetName": "SF_Thyroid",
+      "faces": 25992,
+      "meshNames": [
+        "Object_10.001",
+        "Object_12.001",
+        "Object_14.001",
+        "Object_16.001",
+        "Object_18.001",
+        "Object_19.001",
+        "Object_21.001",
+        "Object_22.001",
+        "Object_24.001",
+        "Object_26.001",
+        "Object_28.001",
+        "Object_30.001",
+        "Object_4.001",
+        "Object_6.001",
+        "Object_8.001"
+      ],
+      "materials": [
+        {
+          "slotKey": "SF_Thyroid__Mat_0",
+          "origName": "Material.001",
+          "baseColor": [
+            0.23561899363994598,
+            0.4479779899120331,
+            0.09772299975156784,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Thyroid__Mat_1",
+          "origName": "Material.005",
+          "baseColor": [
+            0.800000011920929,
+            0.49620500206947327,
+            0.2917940020561218,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Thyroid__Mat_2",
+          "origName": "Material.003",
+          "baseColor": [
+            0.35930100083351135,
+            0.6886799931526184,
+            0.800000011920929,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Thyroid__Mat_3",
+          "origName": "Material.002",
+          "baseColor": [
+            0.037730298936367035,
+            0.5180659890174866,
+            0.5488510131835938,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Thyroid__Mat_4",
+          "origName": "Material.004",
+          "baseColor": [
+            0.14749999344348907,
+            0.17865100502967834,
+            0.800000011920929,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Thyroid__Mat_5",
+          "origName": "Material",
+          "baseColor": [
+            0.3505550026893616,
+            0.01433540042489767,
+            0.01758679933845997,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        },
+        {
+          "slotKey": "SF_Thyroid__Mat_6",
+          "origName": "material_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.6000000238418579,
+          "metallic": 0.0,
+          "alphaMode": "MASK",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_PondFrog",
+      "faces": 20000,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_PondFrog__Mat_0",
+          "origName": "AI_PondFrog__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.38,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_PondFrog__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_BeanCutaway",
+      "faces": 19999,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_BeanCutaway__Mat_0",
+          "origName": "AI_BeanCutaway__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.46,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_BeanCutaway__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_Chrysalis",
+      "faces": 19999,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_Chrysalis__Mat_0",
+          "origName": "AI_Chrysalis__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.44,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_Chrysalis__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_FemaleRepro",
+      "faces": 19999,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_FemaleRepro__Mat_0",
+          "origName": "AI_FemaleRepro__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_FemaleRepro__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_Froglet",
+      "faces": 20000,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_Froglet__Mat_0",
+          "origName": "AI_Froglet__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.38,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_Froglet__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_Lungs",
+      "faces": 20000,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_Lungs__Mat_0",
+          "origName": "AI_Lungs__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_Lungs__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_Planaria",
+      "faces": 20000,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_Planaria__Mat_0",
+          "origName": "AI_Planaria__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.58,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_Planaria__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    },
+    {
+      "assetName": "AI_SwaddledBaby",
+      "faces": 20000,
+      "meshNames": [
+        "geometry_0"
+      ],
+      "materials": [
+        {
+          "slotKey": "AI_SwaddledBaby__Mat_0",
+          "origName": "AI_SwaddledBaby__Mat_0",
+          "baseColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0,
+          "alphaMode": "OPAQUE",
+          "alphaCutoff": 0.5,
+          "doubleSided": true,
+          "useVertexColor": false,
+          "albedoTex": "AI_SwaddledBaby__Mat_0_Albedo.png",
+          "normalTex": ""
+        }
+      ]
+    }
+  ]
+}
