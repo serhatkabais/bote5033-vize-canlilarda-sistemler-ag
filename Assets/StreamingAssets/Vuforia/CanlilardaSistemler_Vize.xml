@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="target_10_s116_icsalgibezleri" size="0.060000 0.060000" />
+    <ImageTarget name="target_09_s111_sinirrefleks" size="0.060000 0.060000" />
+    <ImageTarget name="target_08_s105_zigottanbebege" size="0.060000 0.060000" />
+    <ImageTarget name="target_07_s101_kurbagabaskalasim" size="0.060000 0.060000" />
+    <ImageTarget name="target_06_s098_kelebekbaskalasim" size="0.060000 0.060000" />
+    <ImageTarget name="target_05_s096_tohumcimlenme" size="0.060000 0.060000" />
+    <ImageTarget name="target_04_s090_tozlasmameyve" size="0.060000 0.060000" />
+    <ImageTarget name="target_03_s088_cicekanatomisi" size="0.060000 0.060000" />
+    <ImageTarget name="target_02_s085_rejenerasyon" size="0.060000 0.060000" />
+    <ImageTarget name="target_01_s084_eseysizureme" size="0.060000 0.060000" />
+  </Tracking>
+</QCARConfig>
