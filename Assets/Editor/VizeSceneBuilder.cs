@@ -1,6 +1,8 @@
 using System;
+using System.Globalization;
 using System.IO;
 using System.Linq;
+using System.Text;
 using System.Xml.Linq;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -123,40 +125,108 @@ namespace MuzafferHoca.AR.Vize.Editor
             Debug.Log($"[VizeSceneBuilder] Sahne olusturuldu: {ScenePath} | Hedef sayisi: {Specs.Length} | Baglanan prefab: {boundPrefabs}");
         }
 
+        struct XmlTargetInfo
+        {
+            public string Name;
+            public float Width;
+            public float Height;
+            public float AspectRatio;
+        }
+
+        public static void ConfigureLicenseFromEnvAndBind()
+        {
+            string licFile = Environment.GetEnvironmentVariable("VUFORIA_VIZE_LICENSE_FILE");
+            if (string.IsNullOrEmpty(licFile) || !File.Exists(licFile))
+            {
+                Debug.LogError("[VizeSceneBuilder] VUFORIA_VIZE_LICENSE_FILE bulunamadi.");
+                EditorApplication.Exit(1);
+                return;
+            }
+
+            string key = File.ReadAllText(licFile).Trim();
+            if (string.IsNullOrEmpty(key) || key.Length <= 50)
+            {
+                Debug.LogError("[VizeSceneBuilder] Gecersiz veya eksik lisans anahtari.");
+                EditorApplication.Exit(1);
+                return;
+            }
+
+            Directory.CreateDirectory("Assets/Resources");
+            const string cfgPath = "Assets/Resources/VuforiaConfiguration.asset";
+            var cfg = AssetDatabase.LoadAssetAtPath<VuforiaConfiguration>(cfgPath);
+            if (cfg == null)
+            {
+                var inst = VuforiaConfiguration.Instance;
+                cfg = inst != null
+                    ? UnityEngine.Object.Instantiate(inst)
+                    : ScriptableObject.CreateInstance<VuforiaConfiguration>();
+                AssetDatabase.CreateAsset(cfg, cfgPath);
+            }
+
+            cfg.Vuforia.LicenseKey = key;
+            var cfgSo = new SerializedObject(cfg);
+            SetStringProp(cfgSo, "vuforia.vuforiaLicenseKey", key);
+            SetIntProp(cfgSo, "vuforia.maxSimultaneousImageTargets", 1);
+            cfgSo.ApplyModifiedPropertiesWithoutUndo();
+
+            EditorUtility.SetDirty(cfg);
+            AssetDatabase.SaveAssets();
+            AssetDatabase.Refresh();
+
+            Debug.Log($"[VizeSceneBuilder] VuforiaConfiguration kaydedildi (LicenseKey len={key.Length}).");
+
+            if (!BindImportedVuforiaDatabaseCore())
+            {
+                EditorApplication.Exit(1);
+                return;
+            }
+
+            Debug.Log("[VizeSceneBuilder] BIND_AND_LICENSE_OK");
+        }
+
         [MenuItem("Vize AR/2. Bind Imported Vuforia Database")]
         public static void BindImportedVuforiaDatabase()
+        {
+            BindImportedVuforiaDatabaseCore();
+        }
+
+        static bool BindImportedVuforiaDatabaseCore()
         {
             const string vuforiaStreamDir = "Assets/StreamingAssets/Vuforia";
             if (!Directory.Exists(vuforiaStreamDir))
             {
                 Debug.LogError("[VizeSceneBuilder] Assets/StreamingAssets/Vuforia bulunamadi. Once Vuforia Target Manager'dan indirdiginiz .unitypackage dosyasini ice aktarin.");
-                return;
+                return false;
             }
 
             var xmlPath = Directory.GetFiles(vuforiaStreamDir, "*.xml").FirstOrDefault();
             if (string.IsNullOrEmpty(xmlPath))
             {
                 Debug.LogError("[VizeSceneBuilder] Vuforia XML dosyasi bulunamadi.");
-                return;
+                return false;
             }
 
             string dbName = Path.GetFileNameWithoutExtension(xmlPath);
+            string dataSetPath = $"Vuforia/{dbName}.xml";
             var doc = XDocument.Load(xmlPath);
-            var targetNames = doc.Descendants("ImageTarget")
-                .Select(e => e.Attribute("name")?.Value)
-                .Where(n => !string.IsNullOrEmpty(n))
+            var targets = doc.Descendants("ImageTarget")
+                .Select(e => ParseXmlTarget(e))
+                .Where(t => !string.IsNullOrEmpty(t.Name))
                 .ToArray();
 
             var scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
             var controllers = UnityEngine.Object.FindObjectsByType<VuforiaBookTargetController>();
 
             int boundCount = 0;
+            bool dumpedProps = false;
             foreach (var ctrl in controllers)
             {
-                if (!targetNames.Contains(ctrl.TargetId))
+                var matched = targets.FirstOrDefault(
+                    t => string.Equals(t.Name, ctrl.TargetId, StringComparison.OrdinalIgnoreCase));
+                if (string.IsNullOrEmpty(matched.Name))
                 {
-                    Debug.LogWarning($"[VizeSceneBuilder] Veritabaninda eslesmeyen hedef: {ctrl.TargetId}");
-                    continue;
+                    Debug.LogError($"[VizeSceneBuilder] Veritabaninda eslesmeyen hedef: {ctrl.TargetId}");
+                    return false;
                 }
 
                 var itb = ctrl.GetComponent<ImageTargetBehaviour>();
@@ -164,9 +234,40 @@ namespace MuzafferHoca.AR.Vize.Editor
                     itb = ctrl.gameObject.AddComponent<ImageTargetBehaviour>();
 
                 var so = new SerializedObject(itb);
-                SetProp(so, "mDatabaseName", dbName);
-                SetProp(so, "mTargetName", ctrl.TargetId);
-                SetProp(so, "mType", 0);
+                if (!dumpedProps)
+                {
+                    dumpedProps = true;
+                    LogSerializedProperties(so);
+                }
+
+                if (so.FindProperty("mDataSetPath") == null || so.FindProperty("mTrackableName") == null)
+                {
+                    Debug.LogError("[VizeSceneBuilder] ImageTargetBehaviour uzerinde mDataSetPath veya mTrackableName alani bulunamadi!");
+                    return false;
+                }
+
+                SetStringProp(so, "mDataSetPath", dataSetPath);
+                SetStringProp(so, "mTrackableName", matched.Name);
+                SetIntProp(so, "mImageTargetType", 0);
+                SetFloatProp(so, "mWidth", matched.Width);
+                SetFloatProp(so, "mHeight", matched.Height);
+                SetFloatProp(so, "mLength", matched.Width);
+                SetFloatProp(so, "mAspectRatio", matched.AspectRatio);
+                SetBoolProp(so, "mInitializedInEditor", true);
+
+                string previewPath = $"Assets/Editor/Vuforia/ImageTargetTextures/{dbName}/{matched.Name}_scaled.jpg";
+                if (File.Exists(previewPath))
+                {
+                    var previewProp = so.FindProperty("mPreviewImage");
+                    if (previewProp != null)
+                    {
+                        if (previewProp.propertyType == SerializedPropertyType.String)
+                            previewProp.stringValue = previewPath;
+                        else if (previewProp.propertyType == SerializedPropertyType.ObjectReference)
+                            previewProp.objectReferenceValue = AssetDatabase.LoadAssetAtPath<Texture2D>(previewPath);
+                    }
+                }
+
                 so.ApplyModifiedPropertiesWithoutUndo();
                 EditorUtility.SetDirty(itb);
                 boundCount++;
@@ -175,18 +276,64 @@ namespace MuzafferHoca.AR.Vize.Editor
             EditorSceneManager.SaveScene(scene, ScenePath);
             AssetDatabase.SaveAssets();
             Debug.Log($"[VizeSceneBuilder] Vuforia veritabani baglandi: {dbName} | Baglanan hedef: {boundCount}/{controllers.Length}");
+            return boundCount == controllers.Length && controllers.Length == 10;
         }
 
-        static void SetProp(SerializedObject so, string propName, string val)
+        static XmlTargetInfo ParseXmlTarget(XElement el)
         {
-            var p = so.FindProperty(propName);
-            if (p != null) p.stringValue = val;
+            string name = el.Attribute("name")?.Value;
+            float w = 0.06f;
+            float h = 0.06f;
+            string sizeAttr = el.Attribute("size")?.Value;
+            if (!string.IsNullOrEmpty(sizeAttr))
+            {
+                var parts = sizeAttr.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+                if (parts.Length >= 2)
+                {
+                    float.TryParse(parts[0], NumberStyles.Float, CultureInfo.InvariantCulture, out w);
+                    float.TryParse(parts[1], NumberStyles.Float, CultureInfo.InvariantCulture, out h);
+                }
+            }
+            float aspect = w > 0.0001f ? h / w : 1f;
+            return new XmlTargetInfo { Name = name, Width = w, Height = h, AspectRatio = aspect };
         }
 
-        static void SetProp(SerializedObject so, string propName, int val)
+        static void LogSerializedProperties(SerializedObject so)
+        {
+            var sb = new StringBuilder("[VizeSceneBuilder] ImageTargetBehaviour serialized properties: ");
+            var it = so.GetIterator();
+            bool enterChildren = true;
+            while (it.Next(enterChildren))
+            {
+                enterChildren = false;
+                sb.Append($"{it.propertyPath}({it.propertyType}), ");
+            }
+            Debug.Log(sb.ToString());
+        }
+
+        static void SetStringProp(SerializedObject so, string propName, string val)
         {
             var p = so.FindProperty(propName);
-            if (p != null) p.intValue = val;
+            if (p != null && p.propertyType == SerializedPropertyType.String) p.stringValue = val;
+        }
+
+        static void SetIntProp(SerializedObject so, string propName, int val)
+        {
+            var p = so.FindProperty(propName);
+            if (p != null && (p.propertyType == SerializedPropertyType.Integer || p.propertyType == SerializedPropertyType.Enum))
+                p.intValue = val;
+        }
+
+        static void SetFloatProp(SerializedObject so, string propName, float val)
+        {
+            var p = so.FindProperty(propName);
+            if (p != null && p.propertyType == SerializedPropertyType.Float) p.floatValue = val;
+        }
+
+        static void SetBoolProp(SerializedObject so, string propName, bool val)
+        {
+            var p = so.FindProperty(propName);
+            if (p != null && p.propertyType == SerializedPropertyType.Boolean) p.boolValue = val;
         }
     }
 }

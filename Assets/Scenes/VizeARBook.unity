@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 52840331}
   - component: {fileID: 52840332}
+  - component: {fileID: 52840333}
   m_Layer: 0
   m_Name: Target_06_S098_KelebekBaskalasim
   m_TagString: Untagged
@@ -174,6 +175,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &52840333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 52840330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_06_s098_kelebekbaskalasim
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &168213647
 GameObject:
   m_ObjectHideFlags: 0
@@ -184,6 +212,7 @@ GameObject:
   m_Component:
   - component: {fileID: 168213648}
   - component: {fileID: 168213649}
+  - component: {fileID: 168213650}
   m_Layer: 0
   m_Name: Target_04_S090_TozlasmaMeyve
   m_TagString: Untagged
@@ -229,6 +258,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &168213650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168213647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_04_s090_tozlasmameyve
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &188619253
 GameObject:
   m_ObjectHideFlags: 0
@@ -283,6 +339,7 @@ GameObject:
   m_Component:
   - component: {fileID: 377117216}
   - component: {fileID: 377117217}
+  - component: {fileID: 377117218}
   m_Layer: 0
   m_Name: Target_05_S096_TohumCimlenme
   m_TagString: Untagged
@@ -328,6 +385,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &377117218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377117215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_05_s096_tohumcimlenme
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &705088715
 GameObject:
   m_ObjectHideFlags: 0
@@ -338,6 +422,7 @@ GameObject:
   m_Component:
   - component: {fileID: 705088716}
   - component: {fileID: 705088717}
+  - component: {fileID: 705088718}
   m_Layer: 0
   m_Name: Target_08_S105_ZigottanBebege
   m_TagString: Untagged
@@ -383,6 +468,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &705088718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705088715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_08_s105_zigottanbebege
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &878913842
 GameObject:
   m_ObjectHideFlags: 0
@@ -393,6 +505,7 @@ GameObject:
   m_Component:
   - component: {fileID: 878913843}
   - component: {fileID: 878913844}
+  - component: {fileID: 878913845}
   m_Layer: 0
   m_Name: Target_01_S084_EseysizUreme
   m_TagString: Untagged
@@ -438,6 +551,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &878913845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878913842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_01_s084_eseysizureme
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &890231956
 GameObject:
   m_ObjectHideFlags: 0
@@ -448,6 +588,7 @@ GameObject:
   m_Component:
   - component: {fileID: 890231957}
   - component: {fileID: 890231958}
+  - component: {fileID: 890231959}
   m_Layer: 0
   m_Name: Target_07_S101_KurbagaBaskalasim
   m_TagString: Untagged
@@ -493,6 +634,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &890231959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890231956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_07_s101_kurbagabaskalasim
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &1093024295
 GameObject:
   m_ObjectHideFlags: 0
@@ -503,6 +671,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1093024296}
   - component: {fileID: 1093024297}
+  - component: {fileID: 1093024298}
   m_Layer: 0
   m_Name: Target_03_S088_CicekAnatomisi
   m_TagString: Untagged
@@ -548,6 +717,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &1093024298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093024295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_03_s088_cicekanatomisi
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &1104083501
 GameObject:
   m_ObjectHideFlags: 0
@@ -558,6 +754,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1104083502}
   - component: {fileID: 1104083503}
+  - component: {fileID: 1104083504}
   m_Layer: 0
   m_Name: Target_10_S116_IcSalgiBezleri
   m_TagString: Untagged
@@ -603,6 +800,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &1104083504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1104083501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_10_s116_icsalgibezleri
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &1284137884
 GameObject:
   m_ObjectHideFlags: 0
@@ -810,6 +1034,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1888305055}
   - component: {fileID: 1888305056}
+  - component: {fileID: 1888305057}
   m_Layer: 0
   m_Name: Target_02_S085_Rejenerasyon
   m_TagString: Untagged
@@ -855,6 +1080,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &1888305057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1888305054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_02_s085_rejenerasyon
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &1915546805
 GameObject:
   m_ObjectHideFlags: 0
@@ -865,6 +1117,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1915546806}
   - component: {fileID: 1915546807}
+  - component: {fileID: 1915546808}
   m_Layer: 0
   m_Name: Target_09_S111_SinirRefleks
   m_TagString: Untagged
@@ -910,6 +1163,33 @@ MonoBehaviour:
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
   lostDebounceSeconds: 0.45
+--- !u!114 &1915546808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1915546805}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: target_09_s111_sinirrefleks
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/CanlilardaSistemler_Vize.xml
+  mAspectRatio: 1
+  mImageTargetType: 0
+  mWidth: 0.06
+  mHeight: 0.06
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 1
+  mPreview: {fileID: 0}
 --- !u!1 &2075782583
 GameObject:
   m_ObjectHideFlags: 0
