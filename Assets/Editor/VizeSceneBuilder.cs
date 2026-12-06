@@ -2,7 +2,6 @@ using System;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using System.Reflection;
 using System.Text;
 using System.Xml.Linq;
 using UnityEditor;
@@ -365,28 +364,10 @@ namespace MuzafferHoca.AR.Vize.Editor
 
             var cfgSo = new SerializedObject(cfg);
             string plainKey = cfgSo.FindProperty("vuforia.vuforiaLicenseKey")?.stringValue ?? string.Empty;
-            string ufoKey   = cfgSo.FindProperty("vuforia.ufoLicenseKey")?.stringValue ?? string.Empty;
-
-            if (string.IsNullOrEmpty(cfg.Vuforia.LicenseKey) && ufoKey.Length > 50)
+            Debug.Log($"[VizeSceneBuilder] Lisans kontrolu: plainLen={plainKey.Length}");
+            if (plainKey.Length <= 50)
             {
-                string decoded = TryDecodeUfoLicenseKey(cfg.Vuforia, ufoKey);
-                if (!string.IsNullOrEmpty(decoded) && decoded.Length > 50)
-                {
-                    cfg.Vuforia.LicenseKey = decoded;
-                    SetStringProp(cfgSo, "vuforia.vuforiaLicenseKey", decoded);
-                    SetStringProp(cfgSo, "vuforia.ufoLicenseKey", string.Empty);
-                    cfgSo.ApplyModifiedPropertiesWithoutUndo();
-                    EditorUtility.SetDirty(cfg);
-                    AssetDatabase.SaveAssets();
-                    plainKey = decoded;
-                }
-            }
-
-            int runtimeLen = cfg.Vuforia.LicenseKey != null ? cfg.Vuforia.LicenseKey.Length : 0;
-            Debug.Log($"[VizeSceneBuilder] Lisans kontrolu: runtimeLen={runtimeLen}, plainLen={plainKey.Length}, ufoLen={ufoKey.Length}");
-            if (runtimeLen <= 50 && ufoKey.Length <= 50)
-            {
-                Debug.LogError("[VizeSceneBuilder] VuforiaConfiguration.asset icinde gecerli LicenseKey/ufoLicenseKey yok.");
+                Debug.LogError("[VizeSceneBuilder] VuforiaConfiguration.asset icinde gecerli vuforiaLicenseKey yok.");
                 EditorApplication.Exit(1);
                 return;
             }
@@ -456,52 +437,6 @@ namespace MuzafferHoca.AR.Vize.Editor
                 PlayerSettings.Android.keyaliasPass = string.Empty;
                 AssetDatabase.SaveAssets();
             }
-        }
-
-        static string TryDecodeUfoLicenseKey(object genericVuforiaCfg, string ufoKey)
-        {
-            const BindingFlags flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static;
-            var candidateAssemblies = new[] { typeof(VuforiaConfiguration).Assembly }
-                .Concat(AppDomain.CurrentDomain.GetAssemblies()
-                    .Where(a => a.GetName().Name.StartsWith("Vuforia", StringComparison.OrdinalIgnoreCase)))
-                .Distinct();
-
-            foreach (var asm in candidateAssemblies)
-            {
-                Type[] types;
-                try { types = asm.GetTypes(); }
-                catch (ReflectionTypeLoadException ex) { types = ex.Types.Where(t => t != null).ToArray(); }
-
-                foreach (var t in types)
-                {
-                    foreach (var mi in t.GetMethods(flags))
-                    {
-                        if (!string.Equals(mi.Name, "DecodeLicenseKey", StringComparison.Ordinal))
-                            continue;
-
-                        try
-                        {
-                            var ps = mi.GetParameters();
-                            if (ps.Length == 1 && ps[0].ParameterType == typeof(string) && mi.ReturnType == typeof(string))
-                            {
-                                object target = mi.IsStatic ? null : (t.IsInstanceOfType(genericVuforiaCfg) ? genericVuforiaCfg : null);
-                                if (mi.IsStatic || target != null)
-                                    return mi.Invoke(target, new object[] { ufoKey }) as string;
-                            }
-                            else if (ps.Length == 0 && !mi.IsStatic && t.IsInstanceOfType(genericVuforiaCfg))
-                            {
-                                mi.Invoke(genericVuforiaCfg, null);
-                                return VuforiaConfiguration.Instance?.Vuforia?.LicenseKey;
-                            }
-                        }
-                        catch
-                        {
-                            // Ignore overload mismatch
-                        }
-                    }
-                }
-            }
-            return null;
         }
     }
 }

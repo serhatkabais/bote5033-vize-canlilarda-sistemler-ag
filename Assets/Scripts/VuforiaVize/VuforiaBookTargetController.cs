@@ -37,6 +37,7 @@ namespace MuzafferHoca.AR.Vize
         Transform m_ContentRoot;
         ARModuleBase m_Instance;
         bool m_IsTracking;
+        bool m_Subscribed;
         float m_LostTimer = -1f;
         float m_LoopT;
 
@@ -70,20 +71,29 @@ namespace MuzafferHoca.AR.Vize
             m_ContentRoot.gameObject.SetActive(false);
         }
 
-        void OnEnable()
+        void Start() => EnsureSubscribed();
+
+        void OnEnable() => EnsureSubscribed();
+
+        void EnsureSubscribed()
         {
-            m_Observer = GetComponent<ObserverBehaviour>();
-            if (m_Observer != null)
+            if (m_Observer == null)
+                m_Observer = GetComponent<ObserverBehaviour>();
+            if (m_Observer != null && !m_Subscribed)
             {
                 m_Observer.OnTargetStatusChanged += OnTargetStatusChanged;
+                m_Subscribed = true;
                 HandleStatus(m_Observer.TargetStatus.Status);
             }
         }
 
         void OnDisable()
         {
-            if (m_Observer != null)
+            if (m_Observer != null && m_Subscribed)
+            {
                 m_Observer.OnTargetStatusChanged -= OnTargetStatusChanged;
+                m_Subscribed = false;
+            }
         }
 
         void EnsureContentRoot()
@@ -107,12 +117,15 @@ namespace MuzafferHoca.AR.Vize
 
         void OnTargetStatusChanged(ObserverBehaviour behaviour, TargetStatus targetStatus)
         {
+            Debug.Log($"[VizeAR] {targetId} -> {targetStatus.Status} ({targetStatus.StatusInfo})");
             HandleStatus(targetStatus.Status);
         }
 
         void HandleStatus(Status status)
         {
-            bool trackedNow = status == Status.TRACKED || status == Status.EXTENDED_TRACKED;
+            bool trackedNow = status == Status.TRACKED
+                           || status == Status.EXTENDED_TRACKED
+                           || status == Status.LIMITED;
             if (trackedNow)
             {
                 m_LostTimer = -1f;
