@@ -1,6 +1,11 @@
 using System;
 using UnityEngine;
 using Vuforia;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem.EnhancedTouch;
+using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch;
+using TouchPhase = UnityEngine.InputSystem.TouchPhase;
+#endif
 
 namespace MuzafferHoca.AR.Vize
 {
@@ -33,6 +38,8 @@ namespace MuzafferHoca.AR.Vize
         [Header("Kararlilik")]
         [SerializeField] float lostDebounceSeconds = 0.45f;
 
+        static VuforiaBookTargetController s_ActiveController;
+
         ObserverBehaviour m_Observer;
         Transform m_ContentRoot;
         ARModuleBase m_Instance;
@@ -40,6 +47,18 @@ namespace MuzafferHoca.AR.Vize
         bool m_Subscribed;
         float m_LostTimer = -1f;
         float m_LoopT;
+
+        // Kullanici dokunmatik jest durumu (1 parmak dondurme, 2 parmak olcekleme, cift dokunus sifirlama)
+        float m_TargetYawDeg;
+        float m_TargetPitchDeg;
+        float m_TargetScaleMul = 1f;
+        float m_CurrentYawDeg;
+        float m_CurrentPitchDeg;
+        float m_CurrentScaleMul = 1f;
+        int m_PrevTouchCount;
+        float m_TapStartTime = -10f;
+        Vector2 m_TapStartPos;
+        float m_LastTapTime = -10f;
 
         public string TargetId => targetId;
         public int BookPageNumber => bookPageNumber;
@@ -73,7 +92,14 @@ namespace MuzafferHoca.AR.Vize
 
         void Start() => EnsureSubscribed();
 
-        void OnEnable() => EnsureSubscribed();
+        void OnEnable()
+        {
+#if ENABLE_INPUT_SYSTEM
+            if (!EnhancedTouchSupport.enabled)
+                EnhancedTouchSupport.Enable();
+#endif
+            EnsureSubscribed();
+        }
 
         void EnsureSubscribed()
         {
@@ -89,6 +115,8 @@ namespace MuzafferHoca.AR.Vize
 
         void OnDisable()
         {
+            if (s_ActiveController == this)
+                s_ActiveController = null;
             if (m_Observer != null && m_Subscribed)
             {
                 m_Observer.OnTargetStatusChanged -= OnTargetStatusChanged;
@@ -142,7 +170,9 @@ namespace MuzafferHoca.AR.Vize
         void ShowModule()
         {
             m_IsTracking = true;
+            s_ActiveController = this;
             EnsureContentRoot();
+            ResetUserTransform(true);
             m_ContentRoot.gameObject.SetActive(true);
 
             if (m_Instance == null && modulePrefab != null)
@@ -166,6 +196,8 @@ namespace MuzafferHoca.AR.Vize
         {
             m_IsTracking = false;
             m_LostTimer = -1f;
+            if (s_ActiveController == this)
+                s_ActiveController = null;
             if (m_Instance != null)
                 m_Instance.InternalHide();
             if (m_ContentRoot != null)
@@ -186,6 +218,12 @@ namespace MuzafferHoca.AR.Vize
                 }
             }
 
+            if (s_ActiveController == this)
+            {
+                UpdateTouchGestures();
+                ApplySmoothedTransform();
+            }
+
             if (m_Instance == null || !m_Instance.UsesTimeline) return;
 
             float span = Mathf.Max(0.02f, loopEndT - loopStartT);
@@ -195,6 +233,105 @@ namespace MuzafferHoca.AR.Vize
                 m_LoopT = loopStartT;
 
             m_Instance.SetTimeline(m_LoopT, false);
+        }
+
+        void ResetUserTransform(bool instant)
+        {
+            m_TargetYawDeg = 0f;
+            m_TargetPitchDeg = 0f;
+            m_TargetScaleMul = 1f;
+            m_PrevTouchCount = 0;
+
+            if (instant)
+            {
+                m_CurrentYawDeg = 0f;
+                m_CurrentPitchDeg = 0f;
+                m_CurrentScaleMul = 1f;
+                if (m_ContentRoot != null)
+                {
+                    m_ContentRoot.localRotation = Quaternion.Euler(localEulerOffset);
+                    m_ContentRoot.localScale = Vector3.one * contentScale;
+                }
+            }
+        }
+
+        void UpdateTouchGestures()
+        {
+#if ENABLE_INPUT_SYSTEM
+            var touches = Touch.activeTouches;
+            int count = touches.Count;
+
+            if (count >= 2)
+            {
+                var t0 = touches[0];
+                var t1 = touches[1];
+                Vector2 p0 = t0.screenPosition;
+                Vector2 p1 = t1.screenPosition;
+                Vector2 prev0 = p0 - t0.delta;
+                Vector2 prev1 = p1 - t1.delta;
+
+                float currDist = Vector2.Distance(p0, p1);
+                float prevDist = Vector2.Distance(prev0, prev1);
+                if (prevDist > 12f && currDist > 12f)
+                    m_TargetScaleMul = Mathf.Clamp(m_TargetScaleMul * (currDist / prevDist), 0.35f, 3.0f);
+
+                m_TapStartTime = -10f;
+                m_PrevTouchCount = count;
+                return;
+            }
+
+            if (count == 1)
+            {
+                var t = touches[0];
+                if (t.phase == TouchPhase.Began)
+                {
+                    m_TapStartTime = Time.unscaledTime;
+                    m_TapStartPos = t.screenPosition;
+                }
+                else if (t.phase == TouchPhase.Ended)
+                {
+                    if (m_PrevTouchCount < 2 &&
+                        Time.unscaledTime - m_TapStartTime < 0.25f &&
+                        Vector2.Distance(t.screenPosition, m_TapStartPos) < 25f)
+                    {
+                        if (Time.unscaledTime - m_LastTapTime < 0.32f)
+                        {
+                            ResetUserTransform(false);
+                            m_LastTapTime = -10f;
+                        }
+                        else
+                        {
+                            m_LastTapTime = Time.unscaledTime;
+                        }
+                    }
+                    m_TapStartTime = -10f;
+                }
+                else if (m_PrevTouchCount < 2 && t.phase == TouchPhase.Moved)
+                {
+                    Vector2 delta = t.delta;
+                    m_TargetYawDeg -= (delta.x / Mathf.Max(1f, Screen.width)) * 280f;
+                    m_TargetPitchDeg = Mathf.Clamp(
+                        m_TargetPitchDeg + (delta.y / Mathf.Max(1f, Screen.height)) * 160f,
+                        -45f, 45f);
+                }
+            }
+
+            m_PrevTouchCount = count;
+#endif
+        }
+
+        void ApplySmoothedTransform()
+        {
+            if (m_ContentRoot == null) return;
+            float lerpT = Mathf.Clamp01(18f * Time.deltaTime);
+            m_CurrentYawDeg = Mathf.Lerp(m_CurrentYawDeg, m_TargetYawDeg, lerpT);
+            m_CurrentPitchDeg = Mathf.Lerp(m_CurrentPitchDeg, m_TargetPitchDeg, lerpT);
+            m_CurrentScaleMul = Mathf.Lerp(m_CurrentScaleMul, m_TargetScaleMul, lerpT);
+
+            m_ContentRoot.localRotation =
+                Quaternion.Euler(localEulerOffset) *
+                Quaternion.Euler(m_CurrentPitchDeg, m_CurrentYawDeg, 0f);
+            m_ContentRoot.localScale = Vector3.one * (contentScale * m_CurrentScaleMul);
         }
 
         static void StripUnsupportedUIComponents(GameObject root)
