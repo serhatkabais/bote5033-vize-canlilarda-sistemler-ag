@@ -36,7 +36,7 @@ namespace MuzafferHoca.AR.Vize
         [SerializeField] Vector3 localEulerOffset = Vector3.zero;
 
         [Header("Kararlilik")]
-        [SerializeField] float lostDebounceSeconds = 0.45f;
+        [SerializeField] float lostDebounceSeconds = 0.25f;
 
         static VuforiaBookTargetController s_ActiveController;
 
@@ -151,14 +151,20 @@ namespace MuzafferHoca.AR.Vize
 
         void HandleStatus(Status status)
         {
-            bool trackedNow = status == Status.TRACKED
-                           || status == Status.EXTENDED_TRACKED
-                           || status == Status.LIMITED;
+            bool trackedNow = status == Status.TRACKED;
             if (trackedNow)
             {
                 m_LostTimer = -1f;
                 if (!m_IsTracking)
+                {
                     ShowModule();
+                }
+                else if (s_ActiveController != this)
+                {
+                    if (s_ActiveController != null)
+                        s_ActiveController.HideModule();
+                    s_ActiveController = this;
+                }
             }
             else if (m_IsTracking)
             {
@@ -169,6 +175,9 @@ namespace MuzafferHoca.AR.Vize
 
         void ShowModule()
         {
+            if (s_ActiveController != null && s_ActiveController != this)
+                s_ActiveController.HideModule();
+
             m_IsTracking = true;
             s_ActiveController = this;
             EnsureContentRoot();

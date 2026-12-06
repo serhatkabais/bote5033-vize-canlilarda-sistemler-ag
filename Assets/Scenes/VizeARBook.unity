@@ -169,12 +169,12 @@ MonoBehaviour:
   modulePrefab: {fileID: 1968029984368914618, guid: 9301474a1a096994ea8de8c898e882d1, type: 3}
   initialStep: 0
   loopStartT: 0
-  loopEndT: 0.5
+  loopEndT: 0.49
   loopDurationSec: 14
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &52840333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -252,12 +252,12 @@ MonoBehaviour:
   modulePrefab: {fileID: 7394203085803973939, guid: e5bd2b570c76c5c4ba4b8c989e54e602, type: 3}
   initialStep: 0
   loopStartT: 0
-  loopEndT: 1
+  loopEndT: 0.99
   loopDurationSec: 20
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &168213650
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -379,12 +379,12 @@ MonoBehaviour:
   modulePrefab: {fileID: 1507414259331139897, guid: 3f8ab03b20edcad408ef9ac0161d7cc0, type: 3}
   initialStep: 0
   loopStartT: 0
-  loopEndT: 0.58
-  loopDurationSec: 16
+  loopEndT: 0.49
+  loopDurationSec: 14
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &377117218
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -460,14 +460,14 @@ MonoBehaviour:
   targetId: Target_08_S105_ZigottanBebege
   bookPageNumber: 105
   modulePrefab: {fileID: 3921563741131018297, guid: 35675194a4defae40ada9cc354164308, type: 3}
-  initialStep: 0
-  loopStartT: 0
-  loopEndT: 1
-  loopDurationSec: 20
+  initialStep: 2
+  loopStartT: 0.51
+  loopEndT: 0.99
+  loopDurationSec: 16
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &705088718
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -545,12 +545,12 @@ MonoBehaviour:
   modulePrefab: {fileID: 5962534716106936056, guid: 0cec3630def1c3341884e59b3f6dd88a, type: 3}
   initialStep: 0
   loopStartT: 0
-  loopEndT: 0.72
+  loopEndT: 0.74
   loopDurationSec: 18
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &878913845
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -627,13 +627,13 @@ MonoBehaviour:
   bookPageNumber: 101
   modulePrefab: {fileID: 1968029984368914618, guid: 9301474a1a096994ea8de8c898e882d1, type: 3}
   initialStep: 2
-  loopStartT: 0.5
-  loopEndT: 1
+  loopStartT: 0.51
+  loopEndT: 0.99
   loopDurationSec: 14
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &890231959
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -711,12 +711,12 @@ MonoBehaviour:
   modulePrefab: {fileID: 6809168364098602156, guid: 203eca7059844da47a3a782768093aa0, type: 3}
   initialStep: 0
   loopStartT: 0
-  loopEndT: 1
+  loopEndT: 0.99
   loopDurationSec: 16
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &1093024298
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -794,12 +794,12 @@ MonoBehaviour:
   modulePrefab: {fileID: 7351398718146940039, guid: c258bb649c113ad4ab54fa0db2da6a11, type: 3}
   initialStep: 0
   loopStartT: 0
-  loopEndT: 1
-  loopDurationSec: 22
+  loopEndT: 0.24
+  loopDurationSec: 14
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &1104083504
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1073,13 +1073,13 @@ MonoBehaviour:
   bookPageNumber: 85
   modulePrefab: {fileID: 5962534716106936056, guid: 0cec3630def1c3341884e59b3f6dd88a, type: 3}
   initialStep: 3
-  loopStartT: 0.72
-  loopEndT: 1
+  loopStartT: 0.76
+  loopEndT: 0.99
   loopDurationSec: 12
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &1888305057
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1155,14 +1155,14 @@ MonoBehaviour:
   targetId: Target_09_S111_SinirRefleks
   bookPageNumber: 111
   modulePrefab: {fileID: 6175151390673423478, guid: 093a5dc9653842046af1a768698fecef, type: 3}
-  initialStep: 0
-  loopStartT: 0
-  loopEndT: 1
-  loopDurationSec: 18
+  initialStep: 1
+  loopStartT: 0.26
+  loopEndT: 0.74
+  loopDurationSec: 16
   contentScale: 0.85
   localPositionOffset: {x: 0, y: 0, z: 0}
   localEulerOffset: {x: 0, y: 0, z: 0}
-  lostDebounceSeconds: 0.45
+  lostDebounceSeconds: 0.25
 --- !u!114 &1915546808
 MonoBehaviour:
   m_ObjectHideFlags: 0

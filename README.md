@@ -3,7 +3,7 @@
 **Öğrenci:** Serhat KABAİŞ (`24415000013`)  
 **Ders:** BÖTE5033 – Eğitimde Sanal ve Artırılmış Gerçeklik: Kuram ve Uygulama (Prof. Dr. Muzaffer Özdemir)  
 **Kaynak Kitap:** MEB 6. Sınıf Fen Bilimleri Ders Kitabı — 3. Ünite: *Canlılarda Sistemler* (S. 84–116 arası 10 sayfa)  
-**Uygulama Sürümü:** `v1.0.2` (`versionCode=3`)
+**Uygulama Sürümü:** `v1.0.3` (`versionCode=4`)
 
 ## Teknik Ortam ve Paket Sürümleri
 - **Unity Sürümü:** `6000.6.4f1` (Unity 6 LTS, Universal Render Pipeline `17.6.0`)
@@ -15,7 +15,7 @@
 
 ## Uygulama Tasarımı ve Dokunmatik Etkileşim (Vize Yönergesi Uyumlu)
 - **Arayüzsüz ve Sessiz Açılış:** Uygulama açıldığında doğrudan tam ekran **Vuforia AR Kamera** görünümü gelir; menü, buton, metin kartı veya seslendirme bulunmaz.
-- **Otomatik Takip ve Döngü:** 10 ek işaretçiden biri kameraya tutulduğunda (`TRACKED`, `EXTENDED_TRACKED` veya `LIMITED`) ilgili 3B animasyonlu model sayfa üzerinde otomatik başlar ve tanımlı aralıkta (12–22 sn) döngüde oynar; işaretçi kadrajdan çıktığında `0.45 sn` debounce sonrasında içerik gizlenir.
+- **Otomatik Takip ve Döngü:** 10 ek işaretçiden biri kameraya tutulduğunda (sıkı optik `TRACKED` durumu; `DeviceTracker / Extended Tracking` kapalıdır ve `maxSimultaneousImageTargets = 4` ayarlıdır) ilgili 3B animasyonlu model sayfa üzerinde otomatik başlar ve yalnızca o sayfaya ait tanımlı aralıkta (`12–20 sn`) döngüde oynar. Sayfa değiştirildiğinde önceki aktif hedef anında gizlenir, işaretçi kadrajdan çıktığında `0.25 sn` debounce sonrasında içerik kapanır.
 - **Sıfır-UI Doğrudan Dokunmatik Jestler (`EnhancedTouch`):** Yönergenin arayüzsüz yapısını bozmadan model üzerinde serbest inceleme sağlar:
   - **1 parmak sürükleme:** Yatayda `360°` döndürme, dikeyde `-45°..+45°` eğim (yalnızca aktif görünür hedefi etkiler).
   - **2 parmak kıstırma/açma (pinch):** `%35–%300` arası ölçekleme.
@@ -27,16 +27,16 @@
 
 | # | XML Hedef Adı (`60 × 60 mm`, 5★) | Kitap S. | 3B Modül | Döngü Aralığı |
 |---|---|---|---|---|
-| 1 | `target_01_s084_eseysizureme` | S. 84 | `M1_AsexualReproduction` | `0.00 → 0.72` (18 sn) |
-| 2 | `target_02_s085_rejenerasyon` | S. 85 | `M1_AsexualReproduction` | `0.72 → 1.00` (12 sn) |
-| 3 | `target_03_s088_cicekanatomisi` | S. 88 | `M2_FlowerAnatomy` | `0.00 → 1.00` (16 sn) |
-| 4 | `target_04_s090_tozlasmameyve` | S. 90 | `M3_PollinationLifeCycle` | `0.00 → 1.00` (20 sn) |
-| 5 | `target_05_s096_tohumcimlenme` | S. 96 | `M4_SeedGermination` | `0.00 → 0.58` (16 sn) |
-| 6 | `target_06_s098_kelebekbaskalasim` | S. 98 | `M5_Metamorphosis` | `0.00 → 0.50` (14 sn) |
-| 7 | `target_07_s101_kurbagabaskalasim` | S. 101 | `M5_Metamorphosis` | `0.50 → 1.00` (14 sn) |
-| 8 | `target_08_s105_zigottanbebege` | S. 105 | `M6_HumanReproduction` | `0.00 → 1.00` (20 sn) |
-| 9 | `target_09_s111_sinirrefleks` | S. 111 | `M7_NervousSystem` | `0.00 → 1.00` (18 sn) |
-| 10 | `target_10_s116_icsalgibezleri` | S. 116 | `M8_EndocrineSystem` | `0.00 → 1.00` (22 sn) |
+| 1 | `target_01_s084_eseysizureme` | S. 84 | `M1_AsexualReproduction` | `0.00 → 0.74` (18 sn) |
+| 2 | `target_02_s085_rejenerasyon` | S. 85 | `M1_AsexualReproduction` | `0.76 → 0.99` (12 sn) |
+| 3 | `target_03_s088_cicekanatomisi` | S. 88 | `M2_FlowerAnatomy` | `0.00 → 0.99` (16 sn) |
+| 4 | `target_04_s090_tozlasmameyve` | S. 90 | `M3_PollinationLifeCycle` | `0.00 → 0.99` (20 sn) |
+| 5 | `target_05_s096_tohumcimlenme` | S. 96 | `M4_SeedGermination` | `0.00 → 0.49` (14 sn) |
+| 6 | `target_06_s098_kelebekbaskalasim` | S. 98 | `M5_Metamorphosis` | `0.00 → 0.49` (14 sn) |
+| 7 | `target_07_s101_kurbagabaskalasim` | S. 101 | `M5_Metamorphosis` | `0.51 → 0.99` (14 sn) |
+| 8 | `target_08_s105_zigottanbebege` | S. 105 | `M6_HumanReproduction` | `0.51 → 0.99` (16 sn) |
+| 9 | `target_09_s111_sinirrefleks` | S. 111 | `M7_NervousSystem` | `0.26 → 0.74` (16 sn) |
+| 10 | `target_10_s116_icsalgibezleri` | S. 116 | `M8_EndocrineSystem` | `0.00 → 0.24` (14 sn) |
 
 ## Derleme ve Kurulum Notları
 1. Projeyi Unity `6000.6.4f1` ile açın ve `Assets/Scenes/VizeARBook.unity` sahnesini yükleyin.

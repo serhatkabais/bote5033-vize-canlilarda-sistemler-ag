@@ -33,16 +33,16 @@ namespace MuzafferHoca.AR.Vize.Editor
 
         static readonly TargetSpec[] Specs =
         {
-            new TargetSpec { TargetId = "Target_01_S084_EseysizUreme",      BookPage = 84,  PrefabPath = "Assets/Prefabs/ARModules/M1_AsexualReproduction.prefab",  Step = 0, StartT = 0.00f, EndT = 0.72f, DurationSec = 18f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_02_S085_Rejenerasyon",      BookPage = 85,  PrefabPath = "Assets/Prefabs/ARModules/M1_AsexualReproduction.prefab",  Step = 3, StartT = 0.72f, EndT = 1.00f, DurationSec = 12f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_03_S088_CicekAnatomisi",    BookPage = 88,  PrefabPath = "Assets/Prefabs/ARModules/M2_FlowerAnatomy.prefab",        Step = 0, StartT = 0.00f, EndT = 1.00f, DurationSec = 16f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_04_S090_TozlasmaMeyve",     BookPage = 90,  PrefabPath = "Assets/Prefabs/ARModules/M3_PollinationLifeCycle.prefab", Step = 0, StartT = 0.00f, EndT = 1.00f, DurationSec = 20f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_05_S096_TohumCimlenme",     BookPage = 96,  PrefabPath = "Assets/Prefabs/ARModules/M4_SeedGermination.prefab",      Step = 0, StartT = 0.00f, EndT = 0.58f, DurationSec = 16f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_06_S098_KelebekBaskalasim", BookPage = 98,  PrefabPath = "Assets/Prefabs/ARModules/M5_Metamorphosis.prefab",        Step = 0, StartT = 0.00f, EndT = 0.50f, DurationSec = 14f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_07_S101_KurbagaBaskalasim", BookPage = 101, PrefabPath = "Assets/Prefabs/ARModules/M5_Metamorphosis.prefab",        Step = 2, StartT = 0.50f, EndT = 1.00f, DurationSec = 14f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_08_S105_ZigottanBebege",    BookPage = 105, PrefabPath = "Assets/Prefabs/ARModules/M6_HumanReproduction.prefab",    Step = 0, StartT = 0.00f, EndT = 1.00f, DurationSec = 20f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_09_S111_SinirRefleks",      BookPage = 111, PrefabPath = "Assets/Prefabs/ARModules/M7_NervousSystem.prefab",        Step = 0, StartT = 0.00f, EndT = 1.00f, DurationSec = 18f, Scale = 0.85f },
-            new TargetSpec { TargetId = "Target_10_S116_IcSalgiBezleri",    BookPage = 116, PrefabPath = "Assets/Prefabs/ARModules/M8_EndocrineSystem.prefab",      Step = 0, StartT = 0.00f, EndT = 1.00f, DurationSec = 22f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_01_S084_EseysizUreme",      BookPage = 84,  PrefabPath = "Assets/Prefabs/ARModules/M1_AsexualReproduction.prefab",  Step = 0, StartT = 0.00f, EndT = 0.74f, DurationSec = 18f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_02_S085_Rejenerasyon",      BookPage = 85,  PrefabPath = "Assets/Prefabs/ARModules/M1_AsexualReproduction.prefab",  Step = 3, StartT = 0.76f, EndT = 0.99f, DurationSec = 12f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_03_S088_CicekAnatomisi",    BookPage = 88,  PrefabPath = "Assets/Prefabs/ARModules/M2_FlowerAnatomy.prefab",        Step = 0, StartT = 0.00f, EndT = 0.99f, DurationSec = 16f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_04_S090_TozlasmaMeyve",     BookPage = 90,  PrefabPath = "Assets/Prefabs/ARModules/M3_PollinationLifeCycle.prefab", Step = 0, StartT = 0.00f, EndT = 0.99f, DurationSec = 20f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_05_S096_TohumCimlenme",     BookPage = 96,  PrefabPath = "Assets/Prefabs/ARModules/M4_SeedGermination.prefab",      Step = 0, StartT = 0.00f, EndT = 0.49f, DurationSec = 14f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_06_S098_KelebekBaskalasim", BookPage = 98,  PrefabPath = "Assets/Prefabs/ARModules/M5_Metamorphosis.prefab",        Step = 0, StartT = 0.00f, EndT = 0.49f, DurationSec = 14f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_07_S101_KurbagaBaskalasim", BookPage = 101, PrefabPath = "Assets/Prefabs/ARModules/M5_Metamorphosis.prefab",        Step = 2, StartT = 0.51f, EndT = 0.99f, DurationSec = 14f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_08_S105_ZigottanBebege",    BookPage = 105, PrefabPath = "Assets/Prefabs/ARModules/M6_HumanReproduction.prefab",    Step = 2, StartT = 0.51f, EndT = 0.99f, DurationSec = 16f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_09_S111_SinirRefleks",      BookPage = 111, PrefabPath = "Assets/Prefabs/ARModules/M7_NervousSystem.prefab",        Step = 1, StartT = 0.26f, EndT = 0.74f, DurationSec = 16f, Scale = 0.85f },
+            new TargetSpec { TargetId = "Target_10_S116_IcSalgiBezleri",    BookPage = 116, PrefabPath = "Assets/Prefabs/ARModules/M8_EndocrineSystem.prefab",      Step = 0, StartT = 0.00f, EndT = 0.24f, DurationSec = 14f, Scale = 0.85f },
         };
 
         [MenuItem("Vize AR/1. Build Vize Scene (VizeARBook)")]
@@ -168,7 +168,8 @@ namespace MuzafferHoca.AR.Vize.Editor
             cfg.Vuforia.LicenseKey = key;
             var cfgSo = new SerializedObject(cfg);
             SetStringProp(cfgSo, "vuforia.vuforiaLicenseKey", key);
-            SetIntProp(cfgSo, "vuforia.maxSimultaneousImageTargets", 1);
+            SetIntProp(cfgSo, "vuforia.maxSimultaneousImageTargets", 4);
+            SetBoolProp(cfgSo, "deviceTracker.autoStartTracker", false);
             cfgSo.ApplyModifiedPropertiesWithoutUndo();
 
             EditorUtility.SetDirty(cfg);
